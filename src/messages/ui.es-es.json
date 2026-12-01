@@ -52,19 +52,19 @@
   "add-module": [
     {
       "type": 0,
-      "value": "Select modules to add to the project"
+      "value": "Seleccione los módulos a añadir al proyecto"
     }
   ],
   "add-module-action": [
     {
       "type": 0,
-      "value": "Add module"
+      "value": "Añadir módulo"
     }
   ],
   "add-module-text": [
     {
       "type": 0,
-      "value": "You can add one or more modules to your project by checking the boxes below."
+      "value": "Puede añadir uno o más módulos a su proyecto marcando las casillas de abajo."
     }
   ],
   "added-change": [
@@ -465,30 +465,30 @@
   ],
   "created-file": [
     {
-      "type": 0,
-      "value": "Created "
-    },
-    {
       "type": 1,
       "value": "filename"
+    },
+    {
+      "type": 0,
+      "value": " creado"
     }
   ],
   "data-protection": [
     {
       "type": 0,
-      "value": "Data protection"
+      "value": "Protección de datos"
     }
   ],
   "delete-action": [
     {
       "type": 0,
-      "value": "Delete"
+      "value": "Eliminar"
     }
   ],
   "delete-file-action": [
     {
       "type": 0,
-      "value": "Delete "
+      "value": "Eliminar "
     },
     {
       "type": 1,
@@ -498,7 +498,7 @@
   "deleted-file": [
     {
       "type": 0,
-      "value": "Deleted "
+      "value": "Eliminar "
     },
     {
       "type": 1,
@@ -508,37 +508,37 @@
   "disclaimer": [
     {
       "type": 0,
-      "value": "Disclaimer"
+      "value": "Exención de responsabilidades"
     }
   ],
   "disconnect-action": [
     {
       "type": 0,
-      "value": "Disconnect"
+      "value": "Desconectar"
     }
   ],
   "disconnect-hover": [
     {
       "type": 0,
-      "value": "Disconnect from the Calliope mini"
+      "value": "Desconectar del Calliope mini"
     }
   ],
   "dont-show-again": [
     {
       "type": 0,
-      "value": "Don't show this again"
+      "value": "No mostrar esto de nuevo"
     }
   ],
   "drag-hover": [
     {
       "type": 0,
-      "value": "Drag and drop"
+      "value": "Arrastrar y soltar"
     }
   ],
   "edit-file-action": [
     {
       "type": 0,
-      "value": "Edit "
+      "value": "Editar "
     },
     {
       "type": 1,
@@ -548,47 +548,47 @@
   "edit-name-project-hover": [
     {
       "type": 0,
-      "value": "Edit the name of your project"
+      "value": "Edita el nombre del proyecto"
     }
   ],
   "edit-project-name-action": [
     {
       "type": 0,
-      "value": "Edit project name"
+      "value": "Editar nombre del proyecto"
     }
   ],
   "failed-to-build-hex": [
     {
       "type": 0,
-      "value": "Failed to build the hex file"
+      "value": "No se ha podido generar el archivo HEX"
     }
   ],
   "feedback": [
     {
       "type": 0,
-      "value": "Feedback"
+      "value": "Sugerencias"
     }
   ],
   "file-actions": [
     {
-      "type": 1,
-      "value": "name"
+      "type": 0,
+      "value": "Acciones de archivo "
     },
     {
-      "type": 0,
-      "value": " file actions"
+      "type": 1,
+      "value": "name"
     }
   ],
   "file-already-exists": [
     {
       "type": 0,
-      "value": "This file already exists"
+      "value": "Este archivo ya existe"
     }
   ],
   "file-name-invalid-character": [
     {
       "type": 0,
-      "value": "The name contains an invalid character: "
+      "value": "El nombre contiene un carácter no válido: "
     },
     {
       "type": 1,
@@ -598,43 +598,43 @@
   "file-name-length": [
     {
       "type": 0,
-      "value": "The name is too long"
+      "value": "El nombre es demasiado largo"
     }
   ],
   "file-name-lowercase-only": [
     {
       "type": 0,
-      "value": "The name should be all lowercase"
+      "value": "El nombre debe estar en minúsculas"
     }
   ],
   "file-name-not-empty": [
     {
       "type": 0,
-      "value": "The name cannot be empty"
+      "value": "El nombre no puede estar vacío"
     }
   ],
   "file-name-start-number": [
     {
       "type": 0,
-      "value": "The name cannot start with a number"
+      "value": "El nombre no puede empezar por un número"
     }
   ],
   "file-name-whitespace": [
     {
       "type": 0,
-      "value": "The name cannot contain spaces"
+      "value": "El nombre no puede incluir espacios"
     }
   ],
   "firmware-update-link": [
     {
       "type": 0,
-      "value": "You must "
+      "value": "Debe "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "update your firmware"
+          "value": "actualizar su firmware"
         }
       ],
       "type": 8,
@@ -642,67 +642,67 @@
     },
     {
       "type": 0,
-      "value": " before you can connect to this Calliope mini."
+      "value": " antes de poder conectar a este de Calliope mini."
     }
   ],
   "firmware-update-message": [
     {
       "type": 0,
-      "value": "Connecting to the Calliope mini failed because the firmware on your Calliope mini is too old."
+      "value": "Conexión al Calliope mini falló porque el firmware en su Calliope mini es demasiado viejo."
     }
   ],
   "firmware-update-title": [
     {
       "type": 0,
-      "value": "Firmware update required"
+      "value": "Es necesario actualizar el firmware"
     }
   ],
   "flash-action": [
     {
       "type": 0,
-      "value": "Flash"
+      "value": "Flashear"
     }
   ],
   "flash-hover": [
     {
       "type": 0,
-      "value": "Flash the project directly to the Calliope mini"
+      "value": "Flashear el proyecto directamente al Calliope mini"
     }
   ],
   "flashing-code": [
     {
       "type": 0,
-      "value": "Sending code (flashing)"
+      "value": "Enviando código (flasheando)"
     }
   ],
   "flashing-full-flash-detail": [
     {
       "type": 0,
-      "value": "Your code is being sent (flashed) to your Calliope mini. This can take a while the first time but it will be quicker after that."
+      "value": "El código se está enviando (flasheando) al Calliope mini. Esto puede llevar un tiempo la primera vez, pero después será más rápido."
     }
   ],
   "flashing-micropython": [
     {
       "type": 0,
-      "value": "Flashing MicroPython"
+      "value": "MicroPython flashear"
     }
   ],
   "font-size": [
     {
       "type": 0,
-      "value": "Font size"
+      "value": "Tamaño de fuente"
     }
   ],
   "guide-link": [
     {
       "type": 0,
-      "value": "For more support, see the "
+      "value": "Para obtener más ayuda, consulta la "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Python Editor guide"
+          "value": "guía del Editor de Python"
         }
       ],
       "type": 8,
@@ -712,43 +712,43 @@
   "help": [
     {
       "type": 0,
-      "value": "Help"
+      "value": "Ayuda"
     }
   ],
   "help-support": [
     {
       "type": 0,
-      "value": "Help & support"
+      "value": "Ayuda y asistencia"
     }
   ],
   "help-translate": [
     {
       "type": 0,
-      "value": "Help translate"
+      "value": "Ayudar a traducir"
     }
   ],
   "highlight-code-structure": [
     {
       "type": 0,
-      "value": "Highlight code structure"
+      "value": "Resaltar la estructura del código"
     }
   ],
   "highlight-code-structure-full": [
     {
       "type": 0,
-      "value": "Full"
+      "value": "Lleno"
     }
   ],
   "highlight-code-structure-none": [
     {
       "type": 0,
-      "value": "None"
+      "value": "Nada"
     }
   ],
   "highlight-code-structure-simple": [
     {
       "type": 0,
-      "value": "Simple"
+      "value": "Sencilla"
     }
   ],
   "ideas-tab": [
@@ -760,43 +760,43 @@
   "ideas-tab-description": [
     {
       "type": 0,
-      "value": "Try out these projects, modify them and get inspired"
+      "value": "Prueba estos proyectos y modifícalos para inspirarte"
     }
   ],
   "imprint": [
     {
       "type": 0,
-      "value": "Imprint"
+      "value": "Aviso"
     }
   ],
   "insert-code-action": [
     {
       "type": 0,
-      "value": "Insert code"
+      "value": "Insertar código"
     }
   ],
   "language": [
     {
       "type": 0,
-      "value": "Language"
+      "value": "Idioma"
     }
   ],
   "less-action": [
     {
       "type": 0,
-      "value": "Less"
+      "value": "Menos"
     }
   ],
   "load-error-makecode-info": [
     {
       "type": 0,
-      "value": "This hex file cannot be loaded in the Python Editor. The Python Editor cannot open hex files created with Microsoft MakeCode."
+      "value": "Este archivo HEX no se puede cargar en el Editor de Python. El Editor de Python no puede abrir archivos hexadecimales creados con MakeCode."
     }
   ],
   "load-error-makecode-link": [
     {
       "type": 0,
-      "value": "Please visit "
+      "value": "Por favor visita "
     },
     {
       "children": [
@@ -810,25 +810,25 @@
     },
     {
       "type": 0,
-      "value": " to use this hex file."
+      "value": " para usar este archivo hexadecimal."
     }
   ],
   "load-error-mixed": [
     {
       "type": 0,
-      "value": "A hex file can only be loaded on its own. It replaces all files in the project."
+      "value": "Un archivo HEX únicamente puede cargarse solo. Sustituirá a todos los archivos del proyecto."
     }
   ],
   "load-error-mpy": [
     {
       "type": 0,
-      "value": "This version of the Python Editor doesn't currently support adding .mpy files."
+      "value": "Esta versión del Editor de Python no permite actualmente añadir archivos .mpy."
     }
   ],
   "load-error-title": [
     {
       "type": 0,
-      "value": "Cannot load "
+      "value": "Error al cargar "
     },
     {
       "offset": 0,
@@ -837,7 +837,7 @@
           "value": [
             {
               "type": 0,
-              "value": "file"
+              "value": "archivo"
             }
           ]
         },
@@ -845,7 +845,7 @@
           "value": [
             {
               "type": 0,
-              "value": "files"
+              "value": "archivos"
             }
           ]
         }
@@ -857,48 +857,48 @@
   ],
   "loaded-file-feedback": [
     {
-      "type": 0,
-      "value": "Loaded "
-    },
-    {
       "type": 1,
       "value": "filename"
+    },
+    {
+      "type": 0,
+      "value": " cargado"
     }
   ],
   "loading": [
     {
       "type": 0,
-      "value": "Loading…"
+      "value": "Cargando…"
     }
   ],
   "microbit-hearts-alt": [
     {
       "type": 0,
-      "value": "Calliope mini board with the 5 by 5 LED grid showing a heart"
+      "value": "Placa Calliope mini con la rejilla LED de 5 por 5 mostrando un corazón."
     }
   ],
   "micropython-documentation": [
     {
       "type": 0,
-      "value": "MicroPython documentation"
+      "value": "Documentación de MicroPython"
     }
   ],
   "micropython-history": [
     {
       "type": 0,
-      "value": "Learn how MicroPython on the Calliope mini came to be"
+      "value": "Descubre cómo surgió MicroPython en Calliope mini"
     }
   ],
   "micropython-source-code": [
     {
       "type": 0,
-      "value": "MicroPython "
+      "value": "Código fuente MicroPython "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "source code for the Calliope mini V1"
+          "value": "para Calliope mini V1/V2"
         }
       ],
       "type": 8,
@@ -906,13 +906,13 @@
     },
     {
       "type": 0,
-      "value": " and "
+      "value": " y "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Calliope mini V2"
+          "value": "Calliope mini V3"
         }
       ],
       "type": 8,
@@ -922,13 +922,13 @@
   "more-action": [
     {
       "type": 0,
-      "value": "More"
+      "value": "Más"
     }
   ],
   "more-connect-options": [
     {
       "type": 0,
-      "value": "More connect options"
+      "value": "Más opciones de conexión"
     }
   ],
   "more-ideas": [
@@ -936,7 +936,7 @@
       "children": [
         {
           "type": 0,
-          "value": "More ideas"
+          "value": "Más ideas"
         }
       ],
       "type": 8,
@@ -946,13 +946,13 @@
   "more-save-options": [
     {
       "type": 0,
-      "value": "More save options"
+      "value": "Más opciones para guardar"
     }
   ],
   "multiple-files-message-one": [
     {
       "type": 0,
-      "value": "This project contains "
+      "value": "Este proyecto contiene "
     },
     {
       "offset": 0,
@@ -965,7 +965,7 @@
             },
             {
               "type": 0,
-              "value": " files"
+              "value": " archivos"
             }
           ]
         }
@@ -976,7 +976,7 @@
     },
     {
       "type": 0,
-      "value": " but only "
+      "value": " pero solo se ha descargado "
     },
     {
       "children": [
@@ -990,19 +990,19 @@
     },
     {
       "type": 0,
-      "value": " has been downloaded."
+      "value": "."
     }
   ],
   "multiple-files-message-two": [
     {
       "type": 0,
-      "value": "Use the "
+      "value": "Utiliza el botón "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Save"
+          "value": "Guardar"
         }
       ],
       "type": 8,
@@ -1010,13 +1010,13 @@
     },
     {
       "type": 0,
-      "value": " button to download your whole project as a hex file. You can "
+      "value": " para descargar el proyecto completo como un archivo HEX. Puedes "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Open"
+          "value": "Abrir"
         }
       ],
       "type": 8,
@@ -1024,13 +1024,13 @@
     },
     {
       "type": 0,
-      "value": " the hex file to restore your project. If you prefer to download individual Python files, use the "
+      "value": " el archivo HEX para restaurar el proyecto. Si prefieres descargar archivos Python de forma individual, usa la pestaña "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Project"
+          "value": "Proyecto"
         }
       ],
       "type": 8,
@@ -1038,37 +1038,37 @@
     },
     {
       "type": 0,
-      "value": " tab."
+      "value": "."
     }
   ],
   "multiple-files-title": [
     {
       "type": 0,
-      "value": "Warning: Only main.py downloaded"
+      "value": "Aviso: solo se ha descargado main.py"
     }
   ],
   "name-project": [
     {
       "type": 0,
-      "value": "Name your project"
+      "value": "Pon nombre a tu proyecto"
     }
   ],
   "name-text": [
     {
       "type": 0,
-      "value": "Name"
+      "value": "Nombre"
     }
   ],
   "name-used-when": [
     {
       "type": 0,
-      "value": "The name is used when you save a file."
+      "value": "El nombre se usa al guardar un archivo HEX."
     }
   ],
   "new-file-hint": [
     {
       "type": 0,
-      "value": "We'll add the "
+      "value": "Se añadirá la extensión "
     },
     {
       "children": [
@@ -1082,25 +1082,25 @@
     },
     {
       "type": 0,
-      "value": " extension for you."
+      "value": "."
     }
   ],
   "next-action": [
     {
       "type": 0,
-      "value": "Next"
+      "value": "Siguiente"
     }
   ],
   "not-found-checklist-one": [
     {
       "type": 0,
-      "value": "Is your "
+      "value": "¿Está enchufado tu "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Calliope mini plugged in"
+          "value": "Calliope mini"
         }
       ],
       "type": 8,
@@ -1108,13 +1108,13 @@
     },
     {
       "type": 0,
-      "value": "? Did you "
+      "value": "? ¿Has "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "follow these steps"
+          "value": "seguido estos pasos"
         }
       ],
       "type": 8,
@@ -1128,13 +1128,13 @@
   "not-found-checklist-two": [
     {
       "type": 0,
-      "value": "If you have a "
+      "value": "Si tiene un "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Calliope mini V1"
+          "value": "Calliope mini V1/V2"
         }
       ],
       "type": 8,
@@ -1142,13 +1142,13 @@
     },
     {
       "type": 0,
-      "value": " you may need to "
+      "value": " puede que necesite "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "update the firmware"
+          "value": "actualizar el firmware"
         }
       ],
       "type": 8,
@@ -1158,31 +1158,31 @@
   "not-found-message": [
     {
       "type": 0,
-      "value": "You didn’t select a Calliope mini, or there was a problem connecting to it."
+      "value": "No seleccionaste un Calliope mini o hubo un problema al conectarte a él."
     }
   ],
   "not-found-save-message": [
     {
       "type": 0,
-      "value": "Alternative method: choose Save then follow steps to transfer"
+      "value": "Método alternativo: elige Guardar y sigue los pasos para transferir"
     }
   ],
   "not-found-title": [
     {
       "type": 0,
-      "value": "No Calliope mini found"
+      "value": "No se encontró Calíope mini"
     }
   ],
   "not-found-update-link": [
     {
       "type": 0,
-      "value": "You must "
+      "value": "Debe "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "update your firmware before"
+          "value": "actualizar su firmware"
         }
       ],
       "type": 8,
@@ -1190,55 +1190,55 @@
     },
     {
       "type": 0,
-      "value": " you can connect to this Calliope mini."
+      "value": " antes de poder conectar a este de Calliope mini."
     }
   ],
   "open-action": [
     {
       "type": 0,
-      "value": "Open"
+      "value": "Abrir"
     }
   ],
   "open-file-action": [
     {
       "type": 0,
-      "value": "Open…"
+      "value": "Abierto…"
     }
   ],
   "open-file-dropped": [
     {
       "type": 0,
-      "value": "Open file when dropped"
+      "value": "Abrir archivo al soltarlo"
     }
   ],
   "open-hover": [
     {
       "type": 0,
-      "value": "Open a hex or Python file or add other files"
+      "value": "Abre un archivo HEX o Python o añade otros archivos"
     }
   ],
   "options": [
     {
       "type": 0,
-      "value": "Options"
+      "value": "Opciones"
     }
   ],
   "parameter-help": [
     {
       "type": 0,
-      "value": "Parameter help"
+      "value": "Ayuda con parámetros"
     }
   ],
   "parameter-help-automatic": [
     {
       "type": 0,
-      "value": "Automatic"
+      "value": "Automático"
     }
   ],
   "parameter-help-manual": [
     {
       "type": 0,
-      "value": "Manual ("
+      "value": "("
     },
     {
       "type": 1,
@@ -1246,13 +1246,13 @@
     },
     {
       "type": 0,
-      "value": ")"
+      "value": ") manual"
     }
   ],
   "permanently-delete": [
     {
       "type": 0,
-      "value": "Permanently delete "
+      "value": "¿Eliminar "
     },
     {
       "type": 1,
@@ -1260,19 +1260,19 @@
     },
     {
       "type": 0,
-      "value": "?"
+      "value": " de forma permanente?"
     }
   ],
   "post-save-message-files": [
     {
       "type": 0,
-      "value": "This contains all files in this project (including any additional files, e.g. to run accessories, listed in the "
+      "value": "Contiene todos los archivos de este proyecto (incluyendo cualquier archivo adicional, por ejemplo, para ejecutar accesorios, listados en la pestaña "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Project"
+          "value": "Proyecto"
         }
       ],
       "type": 8,
@@ -1280,19 +1280,19 @@
     },
     {
       "type": 0,
-      "value": " tab)."
+      "value": ")."
     }
   ],
   "post-save-message-one": [
     {
       "type": 0,
-      "value": "You will find your hex file in this computer’s "
+      "value": "Encontrarás el archivo HEX en la carpeta "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Downloads"
+          "value": "Descargas"
         }
       ],
       "type": 8,
@@ -1300,19 +1300,19 @@
     },
     {
       "type": 0,
-      "value": " folder."
+      "value": " de este ordenador."
     }
   ],
   "post-save-message-two": [
     {
       "type": 0,
-      "value": "You can move it to another folder for storage and use "
+      "value": "Puedes moverlo para almacenarlo en otra carpeta y utilizar "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Open"
+          "value": "Abrir"
         }
       ],
       "type": 8,
@@ -1320,25 +1320,25 @@
     },
     {
       "type": 0,
-      "value": " to continue editing later."
+      "value": " para editarlo más tarde."
     }
   ],
   "post-save-title": [
     {
       "type": 0,
-      "value": "Project saved"
+      "value": "Proyecto guardado"
     }
   ],
   "post-save-transfer-hex": [
     {
       "type": 0,
-      "value": "To run this hex file on your Calliope mini "
+      "value": "Para ejecutar este archivo hexadecimal en su Calliope mini "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "follow these steps"
+          "value": "siga estos pasos"
         }
       ],
       "type": 8,
@@ -1352,43 +1352,43 @@
   "project-actions": [
     {
       "type": 0,
-      "value": "Project actions"
+      "value": "Acciones del proyecto"
     }
   ],
   "project-header": [
     {
       "type": 0,
-      "value": "Project header"
+      "value": "Cabecera del proyecto"
     }
   ],
   "project-name": [
     {
       "type": 0,
-      "value": "Project name"
+      "value": "Nombre del proyecto"
     }
   ],
   "project-name-not-empty": [
     {
       "type": 0,
-      "value": "The project name cannot be empty"
+      "value": "El nombre del proyecto no puede estar vacío"
     }
   ],
   "project-tab": [
     {
       "type": 0,
-      "value": "Project"
+      "value": "Proyecto"
     }
   ],
   "project-tab-description": [
     {
       "type": 0,
-      "value": "View, create, add and edit the files in your project"
+      "value": "Ver, crear, añadir y editar los archivos del proyecto"
     }
   ],
   "python-powered": [
     {
       "type": 0,
-      "value": "Python powered"
+      "value": "Funciona con Python"
     }
   ],
   "python-tab": [
@@ -1400,55 +1400,55 @@
   "quit-anyway": [
     {
       "type": 0,
-      "value": "Some of your changes have not been saved. Quit anyway?"
+      "value": "Algunos de sus cambios no han sido guardados. ¿Salir de todos modos?"
     }
   ],
   "read-less": [
     {
       "type": 0,
-      "value": "Read less"
+      "value": "Leer menos"
     }
   ],
   "read-more": [
     {
       "type": 0,
-      "value": "Read more"
+      "value": "Leer más"
     }
   ],
   "redo": [
     {
       "type": 0,
-      "value": "Redo"
+      "value": "Rehacer"
     }
   ],
   "reference-tab": [
     {
       "type": 0,
-      "value": "Reference"
+      "value": "Referencia"
     }
   ],
   "replace-action-label": [
     {
       "type": 0,
-      "value": "Replace"
+      "value": "Reemplazar"
     }
   ],
   "reset-project-action": [
     {
       "type": 0,
-      "value": "Reset project"
+      "value": "Reiniciar proyecto"
     }
   ],
   "reset-project-feedback": [
     {
       "type": 0,
-      "value": "Project reset to the default starter code"
+      "value": "Proyecto restablecido al código de inicio predeterminado"
     }
   ],
   "reset-project-hover": [
     {
       "type": 0,
-      "value": "Resets the project to the default starter code, discarding your work"
+      "value": "Restablece el proyecto al código de inicio predeterminado, descartando tu trabajo"
     }
   ],
   "results-count": [
@@ -1459,7 +1459,7 @@
           "value": [
             {
               "type": 0,
-              "value": "No results"
+              "value": "Sin resultados"
             }
           ]
         },
@@ -1470,7 +1470,7 @@
             },
             {
               "type": 0,
-              "value": " result"
+              "value": " resultado"
             }
           ]
         },
@@ -1481,7 +1481,7 @@
             },
             {
               "type": 0,
-              "value": " results"
+              "value": " resultados"
             }
           ]
         }
@@ -1494,13 +1494,13 @@
   "save-action": [
     {
       "type": 0,
-      "value": "Save"
+      "value": "Guardar"
     }
   ],
   "save-file-action": [
     {
       "type": 0,
-      "value": "Save "
+      "value": "Guardar "
     },
     {
       "type": 1,
@@ -1510,73 +1510,73 @@
   "save-hex-action": [
     {
       "type": 0,
-      "value": "Save project hex"
+      "value": "Guardar proyecto HEX"
     }
   ],
   "save-hover": [
     {
       "type": 0,
-      "value": "Save the project hex file to your computer"
+      "value": "Guarda el archivo HEX del proyecto en el ordenador"
     }
   ],
   "save-python-action": [
     {
       "type": 0,
-      "value": "Save Python script"
+      "value": "Guardar script de Python"
     }
   ],
   "search": [
     {
       "type": 0,
-      "value": "Search"
+      "value": "Buscar"
     }
   ],
   "send-action": [
     {
       "type": 0,
-      "value": "Send to Calliope mini"
+      "value": "Enviar a Calliope mini"
     }
   ],
   "send-hover": [
     {
       "type": 0,
-      "value": "Connect via WebUSB then flash code onto Calliope mini"
+      "value": "Conectar a través de WebUSB y luego a Calliope mini"
     }
   ],
   "serial-collapse": [
     {
       "type": 0,
-      "value": "Hide serial"
+      "value": "Ocultar consola serie"
     }
   ],
   "serial-ctrl-c-action": [
     {
       "type": 0,
-      "value": "Send Ctrl+C for REPL"
+      "value": "Enviar Ctrl+C para REPL"
     }
   ],
   "serial-ctrl-d-action": [
     {
       "type": 0,
-      "value": "Send Ctrl+D to reset"
+      "value": "Enviar Ctrl+D para restablecer"
     }
   ],
   "serial-expand": [
     {
       "type": 0,
-      "value": "Show serial"
+      "value": "Mostrar consola serie"
     }
   ],
   "serial-flashed": [
     {
       "type": 0,
-      "value": "Calliope mini flashed"
+      "value": "Calliope mini parpadeó"
     }
   ],
   "serial-help-ctrl-c": [
     {
       "type": 0,
-      "value": "Use the keyboard shortcut "
+      "value": "Utiliza el atajo de teclado "
     },
     {
       "children": [
@@ -1604,13 +1604,13 @@
     },
     {
       "type": 0,
-      "value": " to interrupt your program. Then you can type Python commands for MicroPython to run. It's a great way to experiment with something new."
+      "value": " para interrumpir el programa. Después podrás escribir comandos de Python para que los ejecute MicroPython. Es una gran manera de experimentar con algo nuevo."
     }
   ],
   "serial-help-ctrl-d": [
     {
       "type": 0,
-      "value": "To start your program running again use "
+      "value": "Para reiniciar el programa, pulsa "
     },
     {
       "children": [
@@ -1644,13 +1644,13 @@
   "serial-help-intro": [
     {
       "type": 0,
-      "value": "The serial terminal shows errors and other output from the program running on your Calliope mini. By default, it shows the most recent error from the program. Expand it to see all the output."
+      "value": "La terminal serie muestra errores y otros resultados del programa que se ejecuta en el Calliope mini. Por defecto, muestra el error más reciente del programa; expándelo para ver todos los resultados."
     }
   ],
   "serial-help-print": [
     {
       "type": 0,
-      "value": "Your program can print messages using the "
+      "value": "El programa puede imprimir mensajes usando la función "
     },
     {
       "children": [
@@ -1664,13 +1664,13 @@
     },
     {
       "type": 0,
-      "value": " function. Try adding "
+      "value": ". Prueba a añadir "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "print('Calliope mini is awesome')"
+          "value": "print('Calliope mini es increíble')"
         }
       ],
       "type": 8,
@@ -1678,79 +1678,79 @@
     },
     {
       "type": 0,
-      "value": " to your program."
+      "value": " al programa."
     }
   ],
   "serial-help-title": [
     {
       "type": 0,
-      "value": "Serial hints and tips"
+      "value": "Consola serie: sugerencias y consejos"
     }
   ],
   "serial-hints-and-tips": [
     {
       "type": 0,
-      "value": "Serial hints and tips"
+      "value": "Consola serie: sugerencias y consejos"
     }
   ],
   "serial-menu": [
     {
       "type": 0,
-      "value": "Serial menu"
+      "value": "Menú consola serie"
     }
   ],
   "serial-ready-to-flash": [
     {
       "type": 0,
-      "value": "Calliope mini ready to flash"
+      "value": "Calliope mini listo para parpadear"
     }
   ],
   "serial-running": [
     {
       "type": 0,
-      "value": "Running…"
+      "value": "Ejecutando…"
     }
   ],
   "serial-terminal": [
     {
       "type": 0,
-      "value": "Serial terminal"
+      "value": "Terminal serie"
     }
   ],
   "setting-allow-editing-third-party": [
     {
       "type": 0,
-      "value": "Allow editing third-party modules"
+      "value": "Permitir la edición de módulos de terceros"
     }
   ],
   "setting-allow-editing-third-party-info": [
     {
       "type": 0,
-      "value": "Changing third-party modules may mean they don’t work as intended."
+      "value": "Cambiar los módulos de terceros puede provocar que no funcionen como deberían."
     }
   ],
   "settings": [
     {
       "type": 0,
-      "value": "Settings"
+      "value": "Ajustes"
     }
   ],
   "show-api-documentation": [
     {
       "type": 0,
-      "value": "Show API documentation"
+      "value": "Mostrar documentación de la API"
     }
   ],
   "show-less": [
     {
       "type": 0,
-      "value": "Show less"
+      "value": "Mostrar menos"
     }
   ],
   "show-less-for": [
     {
       "type": 0,
-      "value": "Show less for "
+      "value": "Mostrar menos de "
     },
     {
       "type": 1,
@@ -1760,13 +1760,13 @@
   "show-more": [
     {
       "type": 0,
-      "value": "Show more"
+      "value": "Mostrar más"
     }
   ],
   "show-more-for": [
     {
       "type": 0,
-      "value": "Show more for "
+      "value": "Mostrar más de "
     },
     {
       "type": 1,
@@ -1776,49 +1776,49 @@
   "sidebar": [
     {
       "type": 0,
-      "value": "Sidebar"
+      "value": "Barra lateral"
     }
   ],
   "sidebar-collapse": [
     {
       "type": 0,
-      "value": "Collapse sidebar"
+      "value": "Ocultar la barra lateral"
     }
   ],
   "sidebar-expand": [
     {
       "type": 0,
-      "value": "Expand sidebar"
+      "value": "Expandir barra lateral"
     }
   ],
   "simulator-accelerometer": [
     {
       "type": 0,
-      "value": "Accelerometer"
+      "value": "Acelerómetro"
     }
   ],
   "simulator-actions": [
     {
       "type": 0,
-      "value": "Simulator actions"
+      "value": "Acciones del simulador"
     }
   ],
   "simulator-button-a": [
     {
       "type": 0,
-      "value": "Button A"
+      "value": "Botón A"
     }
   ],
   "simulator-button-b": [
     {
       "type": 0,
-      "value": "Button B"
+      "value": "Botón B"
     }
   ],
   "simulator-button-hold-label": [
     {
       "type": 0,
-      "value": "Hold button "
+      "value": "Mantener pulsado botón "
     },
     {
       "type": 1,
@@ -1828,7 +1828,7 @@
   "simulator-button-press-label": [
     {
       "type": 0,
-      "value": "Press button "
+      "value": "Pulsar botón "
     },
     {
       "type": 1,
@@ -1838,57 +1838,53 @@
   "simulator-buttons": [
     {
       "type": 0,
-      "value": "Buttons"
+      "value": "Botones"
     }
   ],
   "simulator-collapse": [
     {
       "type": 0,
-      "value": "Collapse simulator"
+      "value": "Contraer simulador"
     }
   ],
   "simulator-collapse-module": [
     {
       "type": 0,
-      "value": "Collapse "
+      "value": "Contraer módulo "
     },
     {
       "type": 1,
       "value": "title"
-    },
-    {
-      "type": 0,
-      "value": " module"
     }
   ],
   "simulator-compass": [
     {
       "type": 0,
-      "value": "Compass"
+      "value": "Brújula"
     }
   ],
   "simulator-compass-heading-one": [
     {
       "type": 0,
-      "value": "Heading"
+      "value": "Título"
     }
   ],
   "simulator-compass-heading-two": [
     {
       "type": 0,
-      "value": "Magnetic field strength"
+      "value": "Fuerza del campo magnético"
     }
   ],
   "simulator-data-logging-empty": [
     {
       "type": 0,
-      "value": "No log entries."
+      "value": "No hay entradas en el registro."
     }
   ],
   "simulator-data-logging-full": [
     {
       "type": 0,
-      "value": "Log full"
+      "value": "Registro lleno"
     }
   ],
   "simulator-data-logging-rows": [
@@ -1899,7 +1895,7 @@
           "value": [
             {
               "type": 0,
-              "value": "No rows logged"
+              "value": "No se han registrado filas"
             }
           ]
         },
@@ -1910,7 +1906,7 @@
             },
             {
               "type": 0,
-              "value": " row logged"
+              "value": " fila registrada"
             }
           ]
         },
@@ -1921,7 +1917,7 @@
             },
             {
               "type": 0,
-              "value": " rows logged"
+              "value": " filas registradas"
             }
           ]
         }
@@ -1934,33 +1930,29 @@
   "simulator-data-logging-save-log": [
     {
       "type": 0,
-      "value": "Save log"
+      "value": "Guardar registro"
     }
   ],
   "simulator-data-logging-truncated": [
     {
       "type": 0,
-      "value": "Older rows not shown"
+      "value": "No se muestran las filas antiguas"
     }
   ],
   "simulator-expand": [
     {
       "type": 0,
-      "value": "Expand simulator"
+      "value": "Expandir simulador"
     }
   ],
   "simulator-expand-module": [
     {
       "type": 0,
-      "value": "Expand "
+      "value": "Expandir módulo "
     },
     {
       "type": 1,
       "value": "title"
-    },
-    {
-      "type": 0,
-      "value": " module"
     }
   ],
   "simulator-gesture-3g": [
@@ -1984,109 +1976,109 @@
   "simulator-gesture-down": [
     {
       "type": 0,
-      "value": "down"
+      "value": "abajo"
     }
   ],
   "simulator-gesture-face-down": [
     {
       "type": 0,
-      "value": "face down"
+      "value": "boca abajo"
     }
   ],
   "simulator-gesture-face-up": [
     {
       "type": 0,
-      "value": "face up"
+      "value": "hacia arriba"
     }
   ],
   "simulator-gesture-freefall": [
     {
       "type": 0,
-      "value": "freefall"
+      "value": "caída libre"
     }
   ],
   "simulator-gesture-left": [
     {
       "type": 0,
-      "value": "left"
+      "value": "izquierda"
     }
   ],
   "simulator-gesture-right": [
     {
       "type": 0,
-      "value": "right"
+      "value": "derecha"
     }
   ],
   "simulator-gesture-select": [
     {
       "type": 0,
-      "value": "Select gesture"
+      "value": "Seleccionar gesto"
     }
   ],
   "simulator-gesture-send": [
     {
       "type": 0,
-      "value": "Send gesture"
+      "value": "Enviar gesto"
     }
   ],
   "simulator-gesture-shake": [
     {
       "type": 0,
-      "value": "shake"
+      "value": "agitar"
     }
   ],
   "simulator-gesture-up": [
     {
       "type": 0,
-      "value": "up"
+      "value": "arriba"
     }
   ],
   "simulator-hide": [
     {
       "type": 0,
-      "value": "Hide simulator"
+      "value": "Iniciar simulador"
     }
   ],
   "simulator-input-hold": [
     {
       "type": 0,
-      "value": "Hold"
+      "value": "Espera"
     }
   ],
   "simulator-input-press": [
     {
       "type": 0,
-      "value": "Press"
+      "value": "Prensa"
     }
   ],
   "simulator-light-level": [
     {
       "type": 0,
-      "value": "Light level"
+      "value": "Nivel de luz"
     }
   ],
   "simulator-log": [
     {
       "type": 0,
-      "value": "Data log"
+      "value": "Registro de datos"
     }
   ],
   "simulator-loud": [
     {
       "type": 0,
-      "value": "Loud"
+      "value": "Ruidoso"
     }
   ],
   "simulator-mute": [
     {
       "type": 0,
-      "value": "Mute"
+      "value": "Silenciar"
     }
   ],
   "simulator-pin-hold-label": [
     {
       "type": 0,
-      "value": "Hold pin "
+      "value": "Mantener pulsado pin "
     },
     {
       "type": 1,
@@ -2096,7 +2088,7 @@
   "simulator-pin-press-label": [
     {
       "type": 0,
-      "value": "Press pin "
+      "value": "Pulsar pin "
     },
     {
       "type": 1,
@@ -2112,7 +2104,7 @@
   "simulator-quiet": [
     {
       "type": 0,
-      "value": "Quiet"
+      "value": "Tranquilo"
     }
   ],
   "simulator-radio": [
@@ -2124,13 +2116,13 @@
   "simulator-radio-code": [
     {
       "type": 0,
-      "value": "Calliope mini sent:"
+      "value": "Calliope mini parpadeó:"
     }
   ],
   "simulator-radio-group-notice": [
     {
       "type": 0,
-      "value": "Radio group set to "
+      "value": "Grupo de radio configurado a "
     },
     {
       "type": 1,
@@ -2140,43 +2132,43 @@
   "simulator-radio-message": [
     {
       "type": 0,
-      "value": "Radio message"
+      "value": "Mensajes de radio"
     }
   ],
   "simulator-radio-message-limit-notice": [
     {
       "type": 0,
-      "value": "Older messages not shown"
+      "value": "No se muestran los mensajes antiguos"
     }
   ],
   "simulator-radio-no-messages": [
     {
       "type": 0,
-      "value": "No messages to show"
+      "value": "No hay mensajes para mostrar"
     }
   ],
   "simulator-radio-off": [
     {
       "type": 0,
-      "value": "The radio is off"
+      "value": "La radio está apagada"
     }
   ],
   "simulator-radio-send": [
     {
       "type": 0,
-      "value": "Send message"
+      "value": "Enviar mensaje"
     }
   ],
   "simulator-radio-user": [
     {
       "type": 0,
-      "value": "You sent:"
+      "value": "Has enviado:"
     }
   ],
   "simulator-reference-link": [
     {
       "type": 0,
-      "value": "Link to Reference section"
+      "value": "Enlace a la sección de referencia"
     }
   ],
   "simulator-reset": [
@@ -2188,91 +2180,91 @@
   "simulator-serial-terminal": [
     {
       "type": 0,
-      "value": "Simulator serial terminal"
+      "value": "Terminal serie del simulador"
     }
   ],
   "simulator-sound-level": [
     {
       "type": 0,
-      "value": "Sound level"
+      "value": "Volumen"
     }
   ],
   "simulator-start-simulator": [
     {
       "type": 0,
-      "value": "Start simulator"
+      "value": "Iniciar simulador"
     }
   ],
   "simulator-stop": [
     {
       "type": 0,
-      "value": "Stop simulator"
+      "value": "Iniciar simulador"
     }
   ],
   "simulator-temperature": [
     {
       "type": 0,
-      "value": "Temperature"
+      "value": "Temperatura"
     }
   ],
   "simulator-title": [
     {
       "type": 0,
-      "value": "Simulator"
+      "value": "Simulador"
     }
   ],
   "simulator-touch-logo": [
     {
       "type": 0,
-      "value": "Touch logo"
+      "value": "Logotipo táctil"
     }
   ],
   "simulator-unmute": [
     {
       "type": 0,
-      "value": "Unmute"
+      "value": "Reactivar audio"
     }
   ],
   "software-versions": [
     {
       "type": 0,
-      "value": "Software versions"
+      "value": "Versión de software"
     }
   ],
   "start-coding-action": [
     {
       "type": 0,
-      "value": "Start coding"
+      "value": "Iniciar codificación"
     }
   ],
   "support": [
     {
       "type": 0,
-      "value": "Support"
+      "value": "Soporte"
     }
   ],
   "terms-of-use": [
     {
       "type": 0,
-      "value": "Terms of use"
+      "value": "Condiciones de uso"
     }
   ],
   "third-party-module-explanation": [
     {
       "type": 0,
-      "value": "This file is a third-party module and is not intended to be edited."
+      "value": "Este archivo es un módulo de terceros y se supone que no se debería editar."
     }
   ],
   "third-party-module-how-to": [
     {
       "type": 0,
-      "value": "Allow editing third-party modules in "
+      "value": "Permite la edición de módulos de terceros en "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Settings"
+          "value": "Configuración"
         }
       ],
       "type": 8,
@@ -2280,51 +2272,47 @@
     },
     {
       "type": 0,
-      "value": " to modify this module."
+      "value": " para modificar este módulo."
     }
   ],
   "timeout-error-description": [
     {
       "type": 0,
-      "value": "Unable to connect to the Calliope mini"
+      "value": "No se puede conectar al Calliope mini"
     }
   ],
   "timeout-error-title": [
     {
       "type": 0,
-      "value": "Connection timed out"
+      "value": "Se ha agotado el tiempo de espera de la conexión"
     }
   ],
   "toolkit-error-loading": [
     {
       "type": 0,
-      "value": "An error occurred loading the toolkit."
+      "value": "Se ha producido un error al cargar las herramientas."
     }
   ],
   "toolkit-view-documentation": [
     {
       "type": 0,
-      "value": "View "
+      "value": "Ver documentación de "
     },
     {
       "type": 1,
       "value": "name"
-    },
-    {
-      "type": 0,
-      "value": " documentation"
     }
   ],
   "transfer-hex-message-one": [
     {
       "type": 0,
-      "value": "Drag the hex file from your "
+      "value": "Arrastra el archivo HEX desde la "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Downloads folder"
+          "value": "Carpeta de descargas"
         }
       ],
       "type": 8,
@@ -2332,13 +2320,13 @@
     },
     {
       "type": 0,
-      "value": " to the "
+      "value": " a la "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "MINI drive"
+          "value": "Unidad MINI"
         }
       ],
       "type": 8,
@@ -2352,13 +2340,13 @@
   "transfer-hex-message-two": [
     {
       "type": 0,
-      "value": "You can "
+      "value": "Puedes "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "Open"
+          "value": "Abrir"
         }
       ],
       "type": 8,
@@ -2366,37 +2354,37 @@
     },
     {
       "type": 0,
-      "value": " the hex file later to continue editing."
+      "value": " el archivo HEX más tarde para editarlo."
     }
   ],
   "transfer-hex-title": [
     {
       "type": 0,
-      "value": "Transfer saved hex file to Calliope mini"
+      "value": "Transferir archivo hexadecimal guardado a Calliope mini"
     }
   ],
   "try-again-action": [
     {
       "type": 0,
-      "value": "Try again"
+      "value": "Inténtelo de nuevo"
     }
   ],
   "undo": [
     {
       "type": 0,
-      "value": "Undo"
+      "value": "Deshacer"
     }
   ],
   "unexpected-error-description": [
     {
       "type": 0,
-      "value": "Please try again or "
+      "value": "Inténtalo otra vez o "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "raise a support request"
+          "value": "solicita asistencia"
         }
       ],
       "type": 8,
@@ -2406,13 +2394,13 @@
   "unexpected-error-title": [
     {
       "type": 0,
-      "value": "Please try again or "
+      "value": "Inténtalo otra vez o "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "raise a support request"
+          "value": "solicita asistencia"
         }
       ],
       "type": 8,
@@ -2422,71 +2410,75 @@
   "untitled-project": [
     {
       "type": 0,
-      "value": "Untitled project"
+      "value": "Proyecto sin título"
     }
   ],
   "update-firmware-action": [
     {
       "type": 0,
-      "value": "Update firmware"
+      "value": "Actualizar firmware"
     }
   ],
   "updated-change": [
     {
       "type": 0,
-      "value": "Updated file "
+      "value": "Archivo "
     },
     {
       "type": 1,
       "value": "changeName"
+    },
+    {
+      "type": 0,
+      "value": " actualizado"
     }
   ],
   "visit-dot-org": [
     {
       "type": 0,
-      "value": "visit calliope.cc (opens in a new tab)"
+      "value": "visitar calliope.cc (abre en una nueva pestaña)"
     }
   ],
   "webusb-error-clear-connect-description-1": [
     {
       "type": 0,
-      "value": "Another process is connected to this device."
+      "value": "Otro proceso está conectado a este dispositivo."
     }
   ],
   "webusb-error-clear-connect-description-2": [
     {
       "type": 0,
-      "value": "Close any other tabs that may be using WebUSB (e.g. MakeCode, Python Editor), or unplug and replug the Calliope mini before trying again."
+      "value": "Cierra cualquier otra pestaña que pueda estar usando WebUSB (por ejemplo, MakeCode or Editor de Python), o desconecta y vuelve a conectar el micro:bit antes de volver a intentarlo."
     }
   ],
   "webusb-error-clear-connect-title": [
     {
       "type": 0,
-      "value": "Unable to claim interface"
+      "value": "No se ha podido solicitar interfaz"
     }
   ],
   "webusb-error-default-title": [
     {
       "type": 0,
-      "value": "WebUSB error"
+      "value": "Error del WebUSB"
     }
   ],
   "webusb-error-reconnect-microbit-description": [
     {
       "type": 0,
-      "value": "Please reconnect your Calliope mini and try again."
+      "value": "Por favor, vuelva a conectar su Calliope mini y vuelva a intentarlo."
     }
   ],
   "webusb-error-update-req-description": [
     {
       "type": 0,
-      "value": "You need to "
+      "value": "Necesita "
     },
     {
       "children": [
         {
           "type": 0,
-          "value": "update your Calliope mini firmware"
+          "value": "actualizar su firmware"
         }
       ],
       "type": 8,
@@ -2494,55 +2486,55 @@
     },
     {
       "type": 0,
-      "value": " to make use of this feature."
+      "value": " de Calliope mini para hacer uso de esta función."
     }
   ],
   "webusb-error-update-req-title": [
     {
       "type": 0,
-      "value": "Please update the Calliope mini firmware"
+      "value": "Por favor, actualice el firmware de Calliope mini"
     }
   ],
   "webusb-not-supported": [
     {
       "type": 0,
-      "value": "Unfortunately, WebUSB is not supported in this browser and your program will be saved to your computer instead. Follow the steps on the next screen to transfer it to your Calliope mini. We recommend Google Chrome or Microsoft Edge so you can connect directly to your Calliope mini."
+      "value": "Desafortunadamente, este navegador no admite WebUSB, por lo que el programa se guardará en el ordenador. Sigue los pasos indicados en la siguiente pantalla para transferirlo al Calliope mini. Recomendamos Google Chrome o Microsoft Edge para poder conectarte directamente al Calliope mini."
     }
   ],
   "webusb-not-supported-title": [
     {
       "type": 0,
-      "value": "This browser does not support WebUSB"
+      "value": "El navegador no es compatible con WebUSB"
     }
   ],
   "webusb-why-use": [
     {
       "type": 0,
-      "value": "With WebUSB you can program your Calliope mini and connect to the serial console directly from the online editor."
+      "value": "Con WebUSB puedes programar el Calliope mini y conectarte a la consola serie directamente desde el editor en línea."
     }
   ],
   "welcome-message": [
     {
       "type": 0,
-      "value": "Watch our short guide to some of the key features, or get coding right away."
+      "value": "Mira nuestra guía breve sobre algunas de las características más importantes o empieza ya a programar."
     }
   ],
   "welcome-title": [
     {
       "type": 0,
-      "value": "Welcome to the Calliope mini Python Editor"
+      "value": "Bienvenido al editor Python de Calliope mini"
     }
   ],
   "zoom-in-action": [
     {
       "type": 0,
-      "value": "Zoom in"
+      "value": "Acercarse"
     }
   ],
   "zoom-out-action": [
     {
       "type": 0,
-      "value": "Zoom out"
+      "value": "Alejar"
     }
   ]
 }

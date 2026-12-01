@@ -24,16 +24,15 @@
     "description": "Aria label to expand a collapsed section about MicroPython"
   },
   "add-module": {
-    "defaultMessage": "Select modules to add to the project",
-    "description": "Tooltip for add module dialog"
+    "defaultMessage": "Seleccione los módulos a añadir al proyecto",
+    "description": "Tooltip for add module button"
   },
   "add-module-action": {
-    "defaultMessage": "Add module",
+    "defaultMessage": "Añadir módulo",
     "description": "Button text for action that adds a module to the current project"
   },
   "add-module-text": {
-    "defaultMessage": "You can add one or more modules to your project by checking the boxes below.",
-    "description": "Text for add module dialog"
+    "defaultMessage": "Puede añadir uno o más módulos a su proyecto marcando las casillas de abajo."
   },
   "added-change": {
     "defaultMessage": "Archivo {changeName} añadido",
@@ -232,163 +231,163 @@
     "description": "Hover and dialog title when creating a new Python file"
   },
   "created-file": {
-    "defaultMessage": "Created {filename}",
+    "defaultMessage": "{filename} creado",
     "description": "Action feedback for creating a file"
   },
   "data-protection": {
-    "defaultMessage": "Data protection",
+    "defaultMessage": "Protección de datos",
     "description": "Data protection simulator panel title"
   },
   "delete-action": {
-    "defaultMessage": "Delete",
+    "defaultMessage": "Eliminar",
     "description": "Button text for delete action"
   },
   "delete-file-action": {
-    "defaultMessage": "Delete {name}",
+    "defaultMessage": "Eliminar {name}",
     "description": "Menu option to delete file"
   },
   "deleted-file": {
-    "defaultMessage": "Deleted {filename}",
+    "defaultMessage": "Eliminar {filename}",
     "description": "Confirmation message that file got deleted"
   },
   "disclaimer": {
-    "defaultMessage": "Disclaimer",
+    "defaultMessage": "Exención de responsabilidades",
     "description": "Disclaimer menu option text"
   },
   "disconnect-action": {
-    "defaultMessage": "Disconnect",
+    "defaultMessage": "Desconectar",
     "description": "Disconnect button text"
   },
   "disconnect-hover": {
-    "defaultMessage": "Disconnect from the Calliope mini",
+    "defaultMessage": "Desconectar del Calliope mini",
     "description": "Disconnect button hover text"
   },
   "dont-show-again": {
-    "defaultMessage": "Don't show this again",
+    "defaultMessage": "No mostrar esto de nuevo",
     "description": "Text to never show a dialog again"
   },
   "drag-hover": {
-    "defaultMessage": "Drag and drop",
+    "defaultMessage": "Arrastrar y soltar",
     "description": "Draggable code hover text"
   },
   "edit-file-action": {
-    "defaultMessage": "Edit {name}",
+    "defaultMessage": "Editar {name}",
     "description": "Menu option to edit file"
   },
   "edit-name-project-hover": {
-    "defaultMessage": "Edit the name of your project",
+    "defaultMessage": "Edita el nombre del proyecto",
     "description": "Text for user to edit the name of the project"
   },
   "edit-project-name-action": {
-    "defaultMessage": "Edit project name",
+    "defaultMessage": "Editar nombre del proyecto",
     "description": "Text for user to edit the name of the project"
   },
   "failed-to-build-hex": {
-    "defaultMessage": "Failed to build the hex file",
+    "defaultMessage": "No se ha podido generar el archivo HEX",
     "description": "Error title when we cannot build the hex file, for example because no storage space. Additional detail is shown separately."
   },
   "feedback": {
-    "defaultMessage": "Feedback",
+    "defaultMessage": "Sugerencias",
     "description": "Feedback action"
   },
   "file-actions": {
-    "defaultMessage": "{name} file actions",
+    "defaultMessage": "Acciones de archivo {name}",
     "description": "Header of file actions for file"
   },
   "file-already-exists": {
-    "defaultMessage": "This file already exists",
+    "defaultMessage": "Este archivo ya existe",
     "description": "File already exists notification text"
   },
   "file-name-invalid-character": {
-    "defaultMessage": "The name contains an invalid character: {invalid}",
+    "defaultMessage": "El nombre contiene un carácter no válido: {invalid}",
     "description": "Warning text for new Python file name with an invalid character"
   },
   "file-name-length": {
-    "defaultMessage": "The name is too long",
+    "defaultMessage": "El nombre es demasiado largo",
     "description": "Warning text for overly long file names (file system limitation)"
   },
   "file-name-lowercase-only": {
-    "defaultMessage": "The name should be all lowercase",
+    "defaultMessage": "El nombre debe estar en minúsculas",
     "description": "Warning text for new Python file with uppercase"
   },
   "file-name-not-empty": {
-    "defaultMessage": "The name cannot be empty",
+    "defaultMessage": "El nombre no puede estar vacío",
     "description": "Warning text for new Python file with empty name"
   },
   "file-name-start-number": {
-    "defaultMessage": "The name cannot start with a number",
+    "defaultMessage": "El nombre no puede empezar por un número",
     "description": "Warning text for new Python file names starting with a number"
   },
   "file-name-whitespace": {
-    "defaultMessage": "The name cannot contain spaces",
+    "defaultMessage": "El nombre no puede incluir espacios",
     "description": "Warning text for new Python file name with whitespace"
   },
   "firmware-update-link": {
-    "defaultMessage": "You must <link>update your firmware</link> before you can connect to this Calliope mini.",
+    "defaultMessage": "Debe <link>actualizar su firmware</link> antes de poder conectar a este de Calliope mini.",
     "description": "Text in the firmware update dialog"
   },
   "firmware-update-message": {
-    "defaultMessage": "Connecting to the Calliope mini failed because the firmware on your Calliope mini is too old.",
+    "defaultMessage": "Conexión al Calliope mini falló porque el firmware en su Calliope mini es demasiado viejo.",
     "description": "Text in the firmware update dialog"
   },
   "firmware-update-title": {
-    "defaultMessage": "Firmware update required",
+    "defaultMessage": "Es necesario actualizar el firmware",
     "description": "Title for the firmware update dialog"
   },
   "flash-action": {
-    "defaultMessage": "Flash",
+    "defaultMessage": "Flashear",
     "description": "Text for flash button"
   },
   "flash-hover": {
-    "defaultMessage": "Flash the project directly to the Calliope mini",
+    "defaultMessage": "Flashear el proyecto directamente al Calliope mini",
     "description": "Hover text over flash button"
   },
   "flashing-code": {
-    "defaultMessage": "Sending code (flashing)",
+    "defaultMessage": "Enviando código (flasheando)",
     "description": "Progress dialog text for partial flashes (quick)"
   },
   "flashing-full-flash-detail": {
-    "defaultMessage": "Your code is being sent (flashed) to your Calliope mini. This can take a while the first time but it will be quicker after that.",
+    "defaultMessage": "El código se está enviando (flasheando) al Calliope mini. Esto puede llevar un tiempo la primera vez, pero después será más rápido.",
     "description": "Message shown after the title in the progress dialog for a full flash"
   },
   "flashing-micropython": {
-    "defaultMessage": "Flashing MicroPython",
+    "defaultMessage": "MicroPython flashear",
     "description": "Progress dialog text for full flashes (slower)"
   },
   "font-size": {
-    "defaultMessage": "Font size",
+    "defaultMessage": "Tamaño de fuente",
     "description": "Font size option text"
   },
   "guide-link": {
-    "defaultMessage": "For more support, see the <link>Python Editor guide</link>",
+    "defaultMessage": "Para obtener más ayuda, consulta la <link>guía del Editor de Python</link>",
     "description": "Text with an external link to support/help content"
   },
   "help": {
-    "defaultMessage": "Help",
+    "defaultMessage": "Ayuda",
     "description": "Help menu label"
   },
   "help-support": {
-    "defaultMessage": "Help & support",
+    "defaultMessage": "Ayuda y asistencia",
     "description": "Menu item for link to support site"
   },
   "help-translate": {
-    "defaultMessage": "Help translate",
+    "defaultMessage": "Ayudar a traducir",
     "description": "Help translate  menu option text"
   },
   "highlight-code-structure": {
-    "defaultMessage": "Highlight code structure",
+    "defaultMessage": "Resaltar la estructura del código",
     "description": "Code structure setting label"
   },
   "highlight-code-structure-full": {
-    "defaultMessage": "Full",
+    "defaultMessage": "Lleno",
     "description": "Highlight code structure option"
   },
   "highlight-code-structure-none": {
-    "defaultMessage": "None",
+    "defaultMessage": "Nada",
     "description": "Highlight code structure option"
   },
   "highlight-code-structure-simple": {
-    "defaultMessage": "Simple",
+    "defaultMessage": "Sencilla",
     "description": "Highlight code structure option"
   },
   "ideas-tab": {
@@ -396,222 +395,222 @@
     "description": "Ideas tab button text. Tab shows programs to give students ideas."
   },
   "ideas-tab-description": {
-    "defaultMessage": "Try out these projects, modify them and get inspired",
+    "defaultMessage": "Prueba estos proyectos y modifícalos para inspirarte",
     "description": "Ideas tab description text. Tab shows programs to give students ideas."
   },
   "imprint": {
-    "defaultMessage": "Imprint",
+    "defaultMessage": "Aviso",
     "description": "Imprint menu option text"
   },
   "insert-code-action": {
-    "defaultMessage": "Insert code"
+    "defaultMessage": "Insertar código"
   },
   "language": {
-    "defaultMessage": "Language",
+    "defaultMessage": "Idioma",
     "description": "Language option text"
   },
   "less-action": {
-    "defaultMessage": "Less",
+    "defaultMessage": "Menos",
     "description": "Less button text (showing less content)"
   },
   "load-error-makecode-info": {
-    "defaultMessage": "This hex file cannot be loaded in the Python Editor. The Python Editor cannot open hex files created with Microsoft MakeCode.",
+    "defaultMessage": "Este archivo HEX no se puede cargar en el Editor de Python. El Editor de Python no puede abrir archivos hexadecimales creados con MakeCode.",
     "description": "Load error message"
   },
   "load-error-makecode-link": {
-    "defaultMessage": "Please visit <link>https://makecode.calliope.cc/</link> to use this hex file.",
+    "defaultMessage": "Por favor visita <link>https://makecode.calliope.cc/</link> para usar este archivo hexadecimal.",
     "description": "Load error message"
   },
   "load-error-mixed": {
-    "defaultMessage": "A hex file can only be loaded on its own. It replaces all files in the project.",
+    "defaultMessage": "Un archivo HEX únicamente puede cargarse solo. Sustituirá a todos los archivos del proyecto.",
     "description": "Load error message"
   },
   "load-error-mpy": {
-    "defaultMessage": "This version of the Python Editor doesn't currently support adding .mpy files.",
+    "defaultMessage": "Esta versión del Editor de Python no permite actualmente añadir archivos .mpy.",
     "description": "Load error message"
   },
   "load-error-title": {
-    "defaultMessage": "Cannot load {fileCount, plural, one {file} other {files}}",
+    "defaultMessage": "Error al cargar {fileCount, plural, one {archivo} other {archivos}}",
     "description": "Title of error dialog when we cannot load files. Uses ICU syntax for pluralisation: https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format."
   },
   "loaded-file-feedback": {
-    "defaultMessage": "Loaded {filename}",
+    "defaultMessage": "{filename} cargado",
     "description": "Success feedback for loading file"
   },
   "loading": {
-    "defaultMessage": "Loading…",
+    "defaultMessage": "Cargando…",
     "description": "Shown on loading indicators"
   },
   "microbit-hearts-alt": {
-    "defaultMessage": "Calliope mini board with the 5 by 5 LED grid showing a heart",
+    "defaultMessage": "Placa Calliope mini con la rejilla LED de 5 por 5 mostrando un corazón.",
     "description": "Alt text for Calliope mini image in About dialog"
   },
   "micropython-documentation": {
-    "defaultMessage": "MicroPython documentation",
+    "defaultMessage": "Documentación de MicroPython",
     "description": "MicroPython documentation menu option text"
   },
   "micropython-history": {
-    "defaultMessage": "Learn how MicroPython on the Calliope mini came to be",
+    "defaultMessage": "Descubre cómo surgió MicroPython en Calliope mini",
     "description": "Links to MicroPython history in the about dialog"
   },
   "micropython-source-code": {
-    "defaultMessage": "MicroPython <linkV1>source code for the Calliope mini V1</linkV1> and <linkV2>Calliope mini V2</linkV2>",
+    "defaultMessage": "Código fuente MicroPython <linkV1>para Calliope mini V1/V2</linkV1> y <linkV2>Calliope mini V3</linkV2>",
     "description": "Links to the MicroPython source code in the about dialog"
   },
   "more-action": {
-    "defaultMessage": "More",
+    "defaultMessage": "Más",
     "description": "More button text (showing more/further content)"
   },
   "more-connect-options": {
-    "defaultMessage": "More connect options",
+    "defaultMessage": "Más opciones de conexión",
     "description": "Aria label for the additional actions menu to the right of the Send to Calliope mini button"
   },
   "more-ideas": {
-    "defaultMessage": "<link>More ideas</link>",
+    "defaultMessage": "<link>Más ideas</link>",
     "description": "Link to more ideas on the calliope.cc website at the end of the ideas section"
   },
   "more-save-options": {
-    "defaultMessage": "More save options",
+    "defaultMessage": "Más opciones para guardar",
     "description": "Aria label for the additional actions menu to the right of the Save button"
   },
   "multiple-files-message-one": {
-    "defaultMessage": "This project contains {fileCount, plural, other {{fileCount} files}} but only <strong>main.py</strong> has been downloaded.",
+    "defaultMessage": "Este proyecto contiene {fileCount, plural, other {{fileCount} archivos}} pero solo se ha descargado <strong>main.py</strong>.",
     "description": "Message in dialog shown when multiple files are available for download. Uses ICU syntax for pluralisation: https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format. In practice, fileCount will always be two or more."
   },
   "multiple-files-message-two": {
-    "defaultMessage": "Use the <strong>Save</strong> button to download your whole project as a hex file. You can <strong>Open</strong> the hex file to restore your project. If you prefer to download individual Python files, use the <strong>Project</strong> tab.",
+    "defaultMessage": "Utiliza el botón <strong>Guardar</strong> para descargar el proyecto completo como un archivo HEX. Puedes <strong>Abrir</strong> el archivo HEX para restaurar el proyecto. Si prefieres descargar archivos Python de forma individual, usa la pestaña <strong>Proyecto</strong>.",
     "description": "Message in dialog shown when multiple files are available for download"
   },
   "multiple-files-title": {
-    "defaultMessage": "Warning: Only main.py downloaded",
+    "defaultMessage": "Aviso: solo se ha descargado main.py",
     "description": "Title of dialog shown when multiple files are available for download but only the main file downloaded."
   },
   "name-project": {
-    "defaultMessage": "Name your project",
+    "defaultMessage": "Pon nombre a tu proyecto",
     "description": "Name your project header"
   },
   "name-text": {
-    "defaultMessage": "Name",
+    "defaultMessage": "Nombre",
     "description": "Header for name field"
   },
   "name-used-when": {
-    "defaultMessage": "The name is used when you save a file.",
+    "defaultMessage": "El nombre se usa al guardar un archivo HEX.",
     "description": "Text under project name field"
   },
   "new-file-hint": {
-    "defaultMessage": "We'll add the <code>.py</code> extension for you.",
+    "defaultMessage": "Se añadirá la extensión <code>.py</code>.",
     "description": "Hint shown in the new Python file dialog"
   },
   "next-action": {
-    "defaultMessage": "Next",
+    "defaultMessage": "Siguiente",
     "description": "Next button text"
   },
   "not-found-checklist-one": {
-    "defaultMessage": "Is your <strong>Calliope mini plugged in</strong>? Did you <link>follow these steps</link>?",
+    "defaultMessage": "¿Está enchufado tu <strong>Calliope mini</strong>? ¿Has <link>seguido estos pasos</link>?",
     "description": "Checklist text in the no Calliope mini found dialog"
   },
   "not-found-checklist-two": {
-    "defaultMessage": "If you have a <strong>Calliope mini V1</strong> you may need to <link>update the firmware</link>",
+    "defaultMessage": "Si tiene un <strong>Calliope mini V1/V2</strong> puede que necesite <link>actualizar el firmware</link>",
     "description": "Checklist text in the no Calliope mini found dialog"
   },
   "not-found-message": {
-    "defaultMessage": "You didn’t select a Calliope mini, or there was a problem connecting to it.",
+    "defaultMessage": "No seleccionaste un Calliope mini o hubo un problema al conectarte a él.",
     "description": "Text in the no Calliope mini found dialog"
   },
   "not-found-save-message": {
-    "defaultMessage": "Alternative method: choose Save then follow steps to transfer",
+    "defaultMessage": "Método alternativo: elige Guardar y sigue los pasos para transferir",
     "description": "Save prompt in the no Calliope mini found dialog"
   },
   "not-found-title": {
-    "defaultMessage": "No Calliope mini found",
+    "defaultMessage": "No se encontró Calíope mini",
     "description": "Title for the Calliope mini found dialog"
   },
   "not-found-update-link": {
-    "defaultMessage": "You must <link>update your firmware before</link> you can connect to this Calliope mini.",
+    "defaultMessage": "Debe <link>actualizar su firmware</link> antes de poder conectar a este de Calliope mini.",
     "description": "Text in the no Calliope mini found dialog"
   },
   "open-action": {
-    "defaultMessage": "Open",
+    "defaultMessage": "Abrir",
     "description": "Open button text"
   },
   "open-file-action": {
-    "defaultMessage": "Open…",
+    "defaultMessage": "Abierto…",
     "description": "Open file button text"
   },
   "open-file-dropped": {
-    "defaultMessage": "Open file when dropped",
+    "defaultMessage": "Abrir archivo al soltarlo",
     "description": "Aria label for file drop target"
   },
   "open-hover": {
-    "defaultMessage": "Open a hex or Python file or add other files",
+    "defaultMessage": "Abre un archivo HEX o Python o añade otros archivos",
     "description": "Hover text over load button"
   },
   "options": {
-    "defaultMessage": "Options",
+    "defaultMessage": "Opciones",
     "description": "Label for an options menu"
   },
   "parameter-help": {
-    "defaultMessage": "Parameter help",
+    "defaultMessage": "Ayuda con parámetros",
     "description": "Setting label to control whether pop-up documentation for function/method parameters is automatically shown."
   },
   "parameter-help-automatic": {
-    "defaultMessage": "Automatic",
+    "defaultMessage": "Automático",
     "description": "Parameter help setting for when the parameter documentation is shown automatically"
   },
   "parameter-help-manual": {
-    "defaultMessage": "Manual ({shortcut})",
+    "defaultMessage": "({shortcut}) manual",
     "description": "Parameter help setting for when the user must press a key combination to open the parameter documentation"
   },
   "permanently-delete": {
-    "defaultMessage": "Permanently delete {filename}?",
+    "defaultMessage": "¿Eliminar {filename} de forma permanente?",
     "description": "Confirmation question to permanently delete file"
   },
   "post-save-message-files": {
-    "defaultMessage": "This contains all files in this project (including any additional files, e.g. to run accessories, listed in the <strong>Project</strong> tab).",
+    "defaultMessage": "Contiene todos los archivos de este proyecto (incluyendo cualquier archivo adicional, por ejemplo, para ejecutar accesorios, listados en la pestaña <strong>Proyecto</strong>).",
     "description": "Message in dialog shown after the user saves the project as a hex file."
   },
   "post-save-message-one": {
-    "defaultMessage": "You will find your hex file in this computer’s <strong>Downloads</strong> folder.",
+    "defaultMessage": "Encontrarás el archivo HEX en la carpeta <strong>Descargas</strong> de este ordenador.",
     "description": "Message in dialog shown after the user saves the project as a hex file."
   },
   "post-save-message-two": {
-    "defaultMessage": "You can move it to another folder for storage and use <strong>Open</strong> to continue editing later.",
+    "defaultMessage": "Puedes moverlo para almacenarlo en otra carpeta y utilizar <strong>Abrir</strong> para editarlo más tarde.",
     "description": "Message in dialog shown after the user saves the project as a hex file."
   },
   "post-save-title": {
-    "defaultMessage": "Project saved",
+    "defaultMessage": "Proyecto guardado",
     "description": "Title of dialog shown after the user saves the project as a hex file."
   },
   "post-save-transfer-hex": {
-    "defaultMessage": "To run this hex file on your Calliope mini <link>follow these steps</link>.",
+    "defaultMessage": "Para ejecutar este archivo hexadecimal en su Calliope mini <link>siga estos pasos</link>.",
     "description": "Message in dialog shown after the user saves the project as a hex file."
   },
   "project-actions": {
-    "defaultMessage": "Project actions",
+    "defaultMessage": "Acciones del proyecto",
     "description": "Aria label for the bar with project actions"
   },
   "project-header": {
-    "defaultMessage": "Project header",
+    "defaultMessage": "Cabecera del proyecto",
     "description": "Aria label for the project header area"
   },
   "project-name": {
-    "defaultMessage": "Project name",
+    "defaultMessage": "Nombre del proyecto",
     "description": "Text used to indicate the project name"
   },
   "project-name-not-empty": {
-    "defaultMessage": "The project name cannot be empty",
+    "defaultMessage": "El nombre del proyecto no puede estar vacío",
     "description": "Validation message for project name"
   },
   "project-tab": {
-    "defaultMessage": "Project",
+    "defaultMessage": "Proyecto",
     "description": "Project tab button text"
   },
   "project-tab-description": {
-    "defaultMessage": "View, create, add and edit the files in your project",
+    "defaultMessage": "Ver, crear, añadir y editar los archivos del proyecto",
     "description": "Project tab description"
   },
   "python-powered": {
-    "defaultMessage": "Python powered",
+    "defaultMessage": "Funciona con Python",
     "description": "Python powered logo alt text"
   },
   "python-tab": {
@@ -619,255 +618,255 @@
     "description": "Python tab text"
   },
   "quit-anyway": {
-    "defaultMessage": "Some of your changes have not been saved. Quit anyway?",
+    "defaultMessage": "Algunos de sus cambios no han sido guardados. ¿Salir de todos modos?",
     "description": "Quit anyway text"
   },
   "read-less": {
-    "defaultMessage": "Read less",
+    "defaultMessage": "Leer menos",
     "description": "Action text to collapse an expanded section"
   },
   "read-more": {
-    "defaultMessage": "Read more",
+    "defaultMessage": "Leer más",
     "description": "Action text to expand a collapsed section"
   },
   "redo": {
-    "defaultMessage": "Redo",
+    "defaultMessage": "Rehacer",
     "description": "Aria label for the redo button"
   },
   "reference-tab": {
-    "defaultMessage": "Reference",
+    "defaultMessage": "Referencia",
     "description": "Reference tab button text"
   },
   "replace-action-label": {
-    "defaultMessage": "Replace",
+    "defaultMessage": "Reemplazar",
     "description": "Action label for replacing project dialog"
   },
   "reset-project-action": {
-    "defaultMessage": "Reset project",
+    "defaultMessage": "Reiniciar proyecto",
     "description": "Action to reset the project to its default state"
   },
   "reset-project-feedback": {
-    "defaultMessage": "Project reset to the default starter code",
+    "defaultMessage": "Proyecto restablecido al código de inicio predeterminado",
     "description": "Confirmation message after resetting the project"
   },
   "reset-project-hover": {
-    "defaultMessage": "Resets the project to the default starter code, discarding your work",
+    "defaultMessage": "Restablece el proyecto al código de inicio predeterminado, descartando tu trabajo",
     "description": "Reset action hover text"
   },
   "results-count": {
-    "defaultMessage": "{count, plural, =0 {No results} one {# result} other {# results}}",
+    "defaultMessage": "{count, plural, =0 {Sin resultados} one {# resultado} other {# resultados}}",
     "description": "Number of results from a search. Uses ICU syntax for pluralisation: https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format."
   },
   "save-action": {
-    "defaultMessage": "Save",
+    "defaultMessage": "Guardar",
     "description": "Save button text"
   },
   "save-file-action": {
-    "defaultMessage": "Save {name}",
+    "defaultMessage": "Guardar {name}",
     "description": "Menu option to save a file"
   },
   "save-hex-action": {
-    "defaultMessage": "Save project hex",
+    "defaultMessage": "Guardar proyecto HEX",
     "description": "Text for menu item for saving a project hex file"
   },
   "save-hover": {
-    "defaultMessage": "Save the project hex file to your computer",
+    "defaultMessage": "Guarda el archivo HEX del proyecto en el ordenador",
     "description": "Hover text over save button"
   },
   "save-python-action": {
-    "defaultMessage": "Save Python script",
+    "defaultMessage": "Guardar script de Python",
     "description": "Save button menu option to save the Python script"
   },
   "search": {
-    "defaultMessage": "Search",
+    "defaultMessage": "Buscar",
     "description": "Aria label for searching documentation"
   },
   "send-action": {
-    "defaultMessage": "Send to Calliope mini",
+    "defaultMessage": "Enviar a Calliope mini",
     "description": "Send to Calliope mini button text"
   },
   "send-hover": {
-    "defaultMessage": "Connect via WebUSB then flash code onto Calliope mini",
+    "defaultMessage": "Conectar a través de WebUSB y luego a Calliope mini",
     "description": "Send button hover text"
   },
   "serial-collapse": {
-    "defaultMessage": "Hide serial",
+    "defaultMessage": "Ocultar consola serie",
     "description": "Action label to collapse the serial console/REPL area"
   },
   "serial-ctrl-c-action": {
-    "defaultMessage": "Send Ctrl+C for REPL",
+    "defaultMessage": "Enviar Ctrl+C para REPL",
     "description": "Button to trigger the Python REPL from the serial area"
   },
   "serial-ctrl-d-action": {
-    "defaultMessage": "Send Ctrl+D to reset",
+    "defaultMessage": "Enviar Ctrl+D para restablecer",
     "description": "Button to reset the Calliope mini from the serial area"
   },
   "serial-expand": {
-    "defaultMessage": "Show serial",
+    "defaultMessage": "Mostrar consola serie",
     "description": "Action label to expand the serial console/REPL area"
   },
   "serial-flashed": {
-    "defaultMessage": "Calliope mini flashed",
+    "defaultMessage": "Calliope mini parpadeó",
     "description": "Shown when your program is in sync with the Calliope mini"
   },
   "serial-help-ctrl-c": {
-    "defaultMessage": "Use the keyboard shortcut <kbd>Ctrl</kbd> + <kbd>C</kbd> to interrupt your program. Then you can type Python commands for MicroPython to run. It's a great way to experiment with something new.",
+    "defaultMessage": "Utiliza el atajo de teclado <kbd>Ctrl</kbd> + <kbd>C</kbd> para interrumpir el programa. Después podrás escribir comandos de Python para que los ejecute MicroPython. Es una gran manera de experimentar con algo nuevo.",
     "description": "Text from the serial hints and tips dialog. kbd tag shows a keyboard key style."
   },
   "serial-help-ctrl-d": {
-    "defaultMessage": "To start your program running again use <kbd>Ctrl</kbd> + <kbd>D</kbd>.",
+    "defaultMessage": "Para reiniciar el programa, pulsa <kbd>Ctrl</kbd> + <kbd>D</kbd>.",
     "description": "Text from the serial hints and tips dialog.  kbd tag shows a keyboard key style."
   },
   "serial-help-intro": {
-    "defaultMessage": "The serial terminal shows errors and other output from the program running on your Calliope mini. By default, it shows the most recent error from the program. Expand it to see all the output.",
+    "defaultMessage": "La terminal serie muestra errores y otros resultados del programa que se ejecuta en el Calliope mini. Por defecto, muestra el error más reciente del programa; expándelo para ver todos los resultados.",
     "description": "Text from the serial hints and tips dialog"
   },
   "serial-help-print": {
-    "defaultMessage": "Your program can print messages using the <code>print</code> function. Try adding <code>print('Calliope mini is awesome')</code> to your program.",
+    "defaultMessage": "El programa puede imprimir mensajes usando la función <code>print</code>. Prueba a añadir <code>print('Calliope mini es increíble')</code> al programa.",
     "description": "Text from the serial hints and tips dialog. code tag shows monospaced font."
   },
   "serial-help-title": {
-    "defaultMessage": "Serial hints and tips",
+    "defaultMessage": "Consola serie: sugerencias y consejos",
     "description": "Title for the serial hints and tips dialog"
   },
   "serial-hints-and-tips": {
-    "defaultMessage": "Serial hints and tips",
+    "defaultMessage": "Consola serie: sugerencias y consejos",
     "description": "Link/button to open the serial hints and tips dialog"
   },
   "serial-menu": {
-    "defaultMessage": "Serial menu",
+    "defaultMessage": "Menú consola serie",
     "description": "Aria label for serial area menu"
   },
   "serial-ready-to-flash": {
-    "defaultMessage": "Calliope mini ready to flash",
+    "defaultMessage": "Calliope mini listo para parpadear",
     "description": "Shown when your program is out of sync with the Calliope mini"
   },
   "serial-running": {
-    "defaultMessage": "Running…",
+    "defaultMessage": "Ejecutando…",
     "description": "Indicator text when the Calliope mini is running a program"
   },
   "serial-terminal": {
-    "defaultMessage": "Serial terminal",
+    "defaultMessage": "Terminal serie",
     "description": "Aria label for the serial terminal"
   },
   "setting-allow-editing-third-party": {
-    "defaultMessage": "Allow editing third-party modules",
+    "defaultMessage": "Permitir la edición de módulos de terceros",
     "description": "Checkbox setting label"
   },
   "setting-allow-editing-third-party-info": {
-    "defaultMessage": "Changing third-party modules may mean they don’t work as intended.",
+    "defaultMessage": "Cambiar los módulos de terceros puede provocar que no funcionen como deberían.",
     "description": "Checkbox setting label"
   },
   "settings": {
-    "defaultMessage": "Settings",
+    "defaultMessage": "Ajustes",
     "description": "Settings text"
   },
   "show-api-documentation": {
-    "defaultMessage": "Show API documentation",
+    "defaultMessage": "Mostrar documentación de la API",
     "description": "Shown on link from editor autocomplete and signature help to the API docs."
   },
   "show-less": {
-    "defaultMessage": "Show less",
+    "defaultMessage": "Mostrar menos",
     "description": "Show less for general progressive disclosure"
   },
   "show-less-for": {
-    "defaultMessage": "Show less for {item}",
+    "defaultMessage": "Mostrar menos de {item}",
     "description": "Show less with item usually for aria label"
   },
   "show-more": {
-    "defaultMessage": "Show more",
+    "defaultMessage": "Mostrar más",
     "description": "Show more for general progressive disclosure"
   },
   "show-more-for": {
-    "defaultMessage": "Show more for {item}",
+    "defaultMessage": "Mostrar más de {item}",
     "description": "Show more with item usually for aria label"
   },
   "sidebar": {
-    "defaultMessage": "Sidebar",
+    "defaultMessage": "Barra lateral",
     "description": "Aria label for the area on the left"
   },
   "sidebar-collapse": {
-    "defaultMessage": "Collapse sidebar",
+    "defaultMessage": "Ocultar la barra lateral",
     "description": "Aria label for the collapse sidebar button"
   },
   "sidebar-expand": {
-    "defaultMessage": "Expand sidebar",
+    "defaultMessage": "Expandir barra lateral",
     "description": "Aria label for the expand sidebar button"
   },
   "simulator-accelerometer": {
-    "defaultMessage": "Accelerometer",
+    "defaultMessage": "Acelerómetro",
     "description": "Simulator Accelerometer panel title"
   },
   "simulator-actions": {
-    "defaultMessage": "Simulator actions",
+    "defaultMessage": "Acciones del simulador",
     "description": "Aria label for the bar with simulator actions (stop, mute etc)"
   },
   "simulator-button-a": {
-    "defaultMessage": "Button A",
+    "defaultMessage": "Botón A",
     "description": "Button A aria label on the simulator board"
   },
   "simulator-button-b": {
-    "defaultMessage": "Button B",
+    "defaultMessage": "Botón B",
     "description": "Button B aria label on the simulator board"
   },
   "simulator-button-hold-label": {
-    "defaultMessage": "Hold button {button}",
+    "defaultMessage": "Mantener pulsado botón {button}",
     "description": "Aria label for simulator toggle button"
   },
   "simulator-button-press-label": {
-    "defaultMessage": "Press button {button}",
+    "defaultMessage": "Pulsar botón {button}",
     "description": "Aria label for simulator push button"
   },
   "simulator-buttons": {
-    "defaultMessage": "Buttons",
+    "defaultMessage": "Botones",
     "description": "Buttons simulator panel title"
   },
   "simulator-collapse": {
-    "defaultMessage": "Collapse simulator",
+    "defaultMessage": "Contraer simulador",
     "description": "Aria label for the collapse simulator button"
   },
   "simulator-collapse-module": {
-    "defaultMessage": "Collapse {title} module",
+    "defaultMessage": "Contraer módulo {title}",
     "description": "Aria label for collapse simulator module button"
   },
   "simulator-compass": {
-    "defaultMessage": "Compass",
+    "defaultMessage": "Brújula",
     "description": "Compass simulator panel title"
   },
   "simulator-compass-heading-one": {
-    "defaultMessage": "Heading",
+    "defaultMessage": "Título",
     "description": "Sub heading for simulator Compass panel"
   },
   "simulator-compass-heading-two": {
-    "defaultMessage": "Magnetic field strength",
+    "defaultMessage": "Fuerza del campo magnético",
     "description": "Sub heading for simulator Compass panel"
   },
   "simulator-data-logging-empty": {
-    "defaultMessage": "No log entries.",
+    "defaultMessage": "No hay entradas en el registro.",
     "description": "Shown in the simulator Data logging table when there are no rows"
   },
   "simulator-data-logging-full": {
-    "defaultMessage": "Log full",
+    "defaultMessage": "Registro lleno",
     "description": "Shown below the simulator Data logging table to warn that the log is full"
   },
   "simulator-data-logging-rows": {
-    "defaultMessage": "{count, plural, =0 {No rows logged} one {# row logged} other {# rows logged}}",
+    "defaultMessage": "{count, plural, =0 {No se han registrado filas} one {# fila registrada} other {# filas registradas}}",
     "description": "Indicator of the number of rows logged in the simulator Data logging table. Uses ICU syntax for pluralisation: https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format."
   },
   "simulator-data-logging-save-log": {
-    "defaultMessage": "Save log",
+    "defaultMessage": "Guardar registro",
     "description": "Action label to save the data log as a file from the Data logging simulator panel"
   },
   "simulator-data-logging-truncated": {
-    "defaultMessage": "Older rows not shown",
+    "defaultMessage": "No se muestran las filas antiguas",
     "description": "Text shown in the simulator Data logging table to indicate that old rows have been omitted"
   },
   "simulator-expand": {
-    "defaultMessage": "Expand simulator",
+    "defaultMessage": "Expandir simulador",
     "description": "Aria label for the expand simulator button"
   },
   "simulator-expand-module": {
-    "defaultMessage": "Expand {title} module",
+    "defaultMessage": "Expandir módulo {title}",
     "description": "Aria label for expand simulator module button"
   },
   "simulator-gesture-3g": {
@@ -883,79 +882,79 @@
     "description": "Simulator gesture option"
   },
   "simulator-gesture-down": {
-    "defaultMessage": "down",
+    "defaultMessage": "abajo",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-face-down": {
-    "defaultMessage": "face down",
+    "defaultMessage": "boca abajo",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-face-up": {
-    "defaultMessage": "face up",
+    "defaultMessage": "hacia arriba",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-freefall": {
-    "defaultMessage": "freefall",
+    "defaultMessage": "caída libre",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-left": {
-    "defaultMessage": "left",
+    "defaultMessage": "izquierda",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-right": {
-    "defaultMessage": "right",
+    "defaultMessage": "derecha",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-select": {
-    "defaultMessage": "Select gesture",
+    "defaultMessage": "Seleccionar gesto",
     "description": "Aria label for the simulator gesture select input"
   },
   "simulator-gesture-send": {
-    "defaultMessage": "Send gesture",
+    "defaultMessage": "Enviar gesto",
     "description": "Aria label for the simulator gesture send button"
   },
   "simulator-gesture-shake": {
-    "defaultMessage": "shake",
+    "defaultMessage": "agitar",
     "description": "Simulator gesture option"
   },
   "simulator-gesture-up": {
-    "defaultMessage": "up",
+    "defaultMessage": "arriba",
     "description": "Simulator gesture option"
   },
   "simulator-hide": {
-    "defaultMessage": "Hide simulator",
+    "defaultMessage": "Iniciar simulador",
     "description": "Hide simulator action"
   },
   "simulator-input-hold": {
-    "defaultMessage": "Hold",
+    "defaultMessage": "Espera",
     "description": "Label for UI toggles to hold simulator buttons or pins"
   },
   "simulator-input-press": {
-    "defaultMessage": "Press",
+    "defaultMessage": "Prensa",
     "description": "Label for UI buttons to press simulator buttons or pins"
   },
   "simulator-light-level": {
-    "defaultMessage": "Light level",
+    "defaultMessage": "Nivel de luz",
     "description": "Light level simulator panel title"
   },
   "simulator-log": {
-    "defaultMessage": "Data log",
+    "defaultMessage": "Registro de datos",
     "description": "Data log simulator panel title"
   },
   "simulator-loud": {
-    "defaultMessage": "Loud",
+    "defaultMessage": "Ruidoso",
     "description": "Simulator sound level high threshold marker hover text. This should match the translation of microbit.SoundEvent.LOUD in the api.en.json file but with differing case."
   },
   "simulator-mute": {
-    "defaultMessage": "Mute",
+    "defaultMessage": "Silenciar",
     "description": "Aria label for the mute simulator button"
   },
   "simulator-pin-hold-label": {
-    "defaultMessage": "Hold pin {pin}",
+    "defaultMessage": "Mantener pulsado pin {pin}",
     "description": "Aria label for simulator pin control"
   },
   "simulator-pin-press-label": {
-    "defaultMessage": "Press pin {pin}",
+    "defaultMessage": "Pulsar pin {pin}",
     "description": "Aria label for simulator pin control"
   },
   "simulator-pins": {
@@ -963,7 +962,7 @@
     "description": "Pins simulator panel title"
   },
   "simulator-quiet": {
-    "defaultMessage": "Quiet",
+    "defaultMessage": "Tranquilo",
     "description": "Simulator sound level low threshold marker hover text. This should match the translation of microbit.SoundEvent.QUIET in the api.en.json file but with differing case."
   },
   "simulator-radio": {
@@ -971,39 +970,39 @@
     "description": "Radio simulator panel title"
   },
   "simulator-radio-code": {
-    "defaultMessage": "Calliope mini sent:",
+    "defaultMessage": "Calliope mini parpadeó:",
     "description": "Visually hidden text for a radio message sent from the simulated Calliope mini. Text of the message follows."
   },
   "simulator-radio-group-notice": {
-    "defaultMessage": "Radio group set to {groupNumber}",
+    "defaultMessage": "Grupo de radio configurado a {groupNumber}",
     "description": "Message in radio simulator area when the radio group changes"
   },
   "simulator-radio-message": {
-    "defaultMessage": "Radio message",
+    "defaultMessage": "Mensajes de radio",
     "description": "Label and placeholder for the simulator radio message input field"
   },
   "simulator-radio-message-limit-notice": {
-    "defaultMessage": "Older messages not shown",
+    "defaultMessage": "No se muestran los mensajes antiguos",
     "description": "Text shown when the number of radio messages has been capped in the simulator user interface"
   },
   "simulator-radio-no-messages": {
-    "defaultMessage": "No messages to show",
+    "defaultMessage": "No hay mensajes para mostrar",
     "description": "Text shown when there are no radio messages to display in the simulator user interface"
   },
   "simulator-radio-off": {
-    "defaultMessage": "The radio is off",
+    "defaultMessage": "La radio está apagada",
     "description": "Text shown when there are no radio messages because the radio is off in the simulator user interface"
   },
   "simulator-radio-send": {
-    "defaultMessage": "Send message",
+    "defaultMessage": "Enviar mensaje",
     "description": "Aria label for the simulator radio send button"
   },
   "simulator-radio-user": {
-    "defaultMessage": "You sent:",
+    "defaultMessage": "Has enviado:",
     "description": "Visually hidden text for a radio message sent from the user to the simulated Calliope mini. Text of the message follows."
   },
   "simulator-reference-link": {
-    "defaultMessage": "Link to Reference section",
+    "defaultMessage": "Enlace a la sección de referencia",
     "description": "Aria label for simulator Reference link button"
   },
   "simulator-reset": {
@@ -1011,175 +1010,175 @@
     "description": "Aria label for the reset simulator button"
   },
   "simulator-serial-terminal": {
-    "defaultMessage": "Simulator serial terminal",
+    "defaultMessage": "Terminal serie del simulador",
     "description": "Aria label for the simulator serial terminal"
   },
   "simulator-sound-level": {
-    "defaultMessage": "Sound level",
+    "defaultMessage": "Volumen",
     "description": "Sound level simulator panel title"
   },
   "simulator-start-simulator": {
-    "defaultMessage": "Start simulator",
+    "defaultMessage": "Iniciar simulador",
     "description": "Aria label for the large play button on the simulator board"
   },
   "simulator-stop": {
-    "defaultMessage": "Stop simulator",
+    "defaultMessage": "Iniciar simulador",
     "description": "Aria label for the stop simulator button"
   },
   "simulator-temperature": {
-    "defaultMessage": "Temperature",
+    "defaultMessage": "Temperatura",
     "description": "Temperature simulator panel title"
   },
   "simulator-title": {
-    "defaultMessage": "Simulator",
+    "defaultMessage": "Simulador",
     "description": "Simulator title"
   },
   "simulator-touch-logo": {
-    "defaultMessage": "Touch logo",
+    "defaultMessage": "Logotipo táctil",
     "description": "Name for the touch logo pin on the V2 Calliope mini board. Used in the simulator."
   },
   "simulator-unmute": {
-    "defaultMessage": "Unmute",
+    "defaultMessage": "Reactivar audio",
     "description": "Aria label for the unmute simulator button"
   },
   "software-versions": {
-    "defaultMessage": "Software versions",
+    "defaultMessage": "Versión de software",
     "description": "Heading for a table of software versions in the about dialog"
   },
   "start-coding-action": {
-    "defaultMessage": "Start coding",
+    "defaultMessage": "Iniciar codificación",
     "description": "Start coding button text"
   },
   "support": {
-    "defaultMessage": "Support",
+    "defaultMessage": "Soporte",
     "description": "Support menu option text"
   },
   "terms-of-use": {
-    "defaultMessage": "Terms of use",
+    "defaultMessage": "Condiciones de uso",
     "description": "Terms of use menu option text"
   },
   "third-party-module-explanation": {
-    "defaultMessage": "This file is a third-party module and is not intended to be edited.",
+    "defaultMessage": "Este archivo es un módulo de terceros y se supone que no se debería editar.",
     "description": "Explanation shown instead of the code editor for third-party modules."
   },
   "third-party-module-how-to": {
-    "defaultMessage": "Allow editing third-party modules in <link>Settings</link> to modify this module.",
+    "defaultMessage": "Permite la edición de módulos de terceros en <link>Configuración</link> para modificar este módulo.",
     "description": "Explanation of how to allow editing for third-party modules."
   },
   "timeout-error-description": {
-    "defaultMessage": "Unable to connect to the Calliope mini",
+    "defaultMessage": "No se puede conectar al Calliope mini",
     "description": "Description for error messages relating to WebUSB timeout"
   },
   "timeout-error-title": {
-    "defaultMessage": "Connection timed out",
+    "defaultMessage": "Se ha agotado el tiempo de espera de la conexión",
     "description": "Title for error messages relating to WebUSB timeout"
   },
   "toolkit-error-loading": {
-    "defaultMessage": "An error occurred loading the toolkit.",
+    "defaultMessage": "Se ha producido un error al cargar las herramientas.",
     "description": "Error shown if we failed to load toolkit content"
   },
   "toolkit-view-documentation": {
-    "defaultMessage": "View {name} documentation",
+    "defaultMessage": "Ver documentación de {name}",
     "description": "Aria label for the toolkit topic right arrow"
   },
   "transfer-hex-message-one": {
-    "defaultMessage": "Drag the hex file from your <strong>Downloads folder</strong> to the <strong>MINI drive</strong>.",
+    "defaultMessage": "Arrastra el archivo HEX desde la <strong>Carpeta de descargas</strong> a la <strong>Unidad MINI</strong>.",
     "description": "Text in the transfer hex dialog"
   },
   "transfer-hex-message-two": {
-    "defaultMessage": "You can <strong>Open</strong> the hex file later to continue editing.",
+    "defaultMessage": "Puedes <strong>Abrir</strong> el archivo HEX más tarde para editarlo.",
     "description": "Text in the transfer hex dialog"
   },
   "transfer-hex-title": {
-    "defaultMessage": "Transfer saved hex file to Calliope mini",
+    "defaultMessage": "Transferir archivo hexadecimal guardado a Calliope mini",
     "description": "Title for the transfer hex dialog"
   },
   "try-again-action": {
-    "defaultMessage": "Try again",
+    "defaultMessage": "Inténtelo de nuevo",
     "description": "Try again button text"
   },
   "undo": {
-    "defaultMessage": "Undo",
+    "defaultMessage": "Deshacer",
     "description": "Aria label for the undo button"
   },
   "unexpected-error-description": {
-    "defaultMessage": "Please try again or <link>raise a support request</link>",
+    "defaultMessage": "Inténtalo otra vez o <link>solicita asistencia</link>",
     "description": "Text shown for unexpected error scenarios"
   },
   "unexpected-error-title": {
-    "defaultMessage": "Please try again or <link>raise a support request</link>",
+    "defaultMessage": "Inténtalo otra vez o <link>solicita asistencia</link>",
     "description": "Text shown for unexpected error scenarios"
   },
   "untitled-project": {
-    "defaultMessage": "Untitled project",
+    "defaultMessage": "Proyecto sin título",
     "description": "Title for a new project"
   },
   "update-firmware-action": {
-    "defaultMessage": "Update firmware",
+    "defaultMessage": "Actualizar firmware",
     "description": "Update firmware button text"
   },
   "updated-change": {
-    "defaultMessage": "Updated file {changeName}",
+    "defaultMessage": "Archivo {changeName} actualizado",
     "description": "Change made to file"
   },
   "visit-dot-org": {
-    "defaultMessage": "visit calliope.cc (opens in a new tab)",
+    "defaultMessage": "visitar calliope.cc (abre en una nueva pestaña)",
     "description": "alt text for logo link to .org"
   },
   "webusb-error-clear-connect-description-1": {
-    "defaultMessage": "Another process is connected to this device.",
+    "defaultMessage": "Otro proceso está conectado a este dispositivo.",
     "description": "Part of WebUSB error message"
   },
   "webusb-error-clear-connect-description-2": {
-    "defaultMessage": "Close any other tabs that may be using WebUSB (e.g. MakeCode, Python Editor), or unplug and replug the Calliope mini before trying again.",
+    "defaultMessage": "Cierra cualquier otra pestaña que pueda estar usando WebUSB (por ejemplo, MakeCode or Editor de Python), o desconecta y vuelve a conectar el micro:bit antes de volver a intentarlo.",
     "description": "Part of WebUSB error message"
   },
   "webusb-error-clear-connect-title": {
-    "defaultMessage": "Unable to claim interface",
+    "defaultMessage": "No se ha podido solicitar interfaz",
     "description": "Title of error for WebUsb connection"
   },
   "webusb-error-default-title": {
-    "defaultMessage": "WebUSB error",
+    "defaultMessage": "Error del WebUSB",
     "description": "Default title for error messages relating to WebUSB"
   },
   "webusb-error-reconnect-microbit-description": {
-    "defaultMessage": "Please reconnect your Calliope mini and try again.",
+    "defaultMessage": "Por favor, vuelva a conectar su Calliope mini y vuelva a intentarlo.",
     "description": "Part of WebUSB error message"
   },
   "webusb-error-update-req-description": {
-    "defaultMessage": "You need to <link>update your Calliope mini firmware</link> to make use of this feature.",
+    "defaultMessage": "Necesita <link>actualizar su firmware</link> de Calliope mini para hacer uso de esta función.",
     "description": "WebUSB error telling user to update firmware"
   },
   "webusb-error-update-req-title": {
-    "defaultMessage": "Please update the Calliope mini firmware",
+    "defaultMessage": "Por favor, actualice el firmware de Calliope mini",
     "description": "Error text telling user to update firmware"
   },
   "webusb-not-supported": {
-    "defaultMessage": "Unfortunately, WebUSB is not supported in this browser and your program will be saved to your computer instead. Follow the steps on the next screen to transfer it to your Calliope mini. We recommend Google Chrome or Microsoft Edge so you can connect directly to your Calliope mini.",
+    "defaultMessage": "Desafortunadamente, este navegador no admite WebUSB, por lo que el programa se guardará en el ordenador. Sigue los pasos indicados en la siguiente pantalla para transferirlo al Calliope mini. Recomendamos Google Chrome o Microsoft Edge para poder conectarte directamente al Calliope mini.",
     "description": "Explantion shown when user's browser doesn't support WebUSB"
   },
   "webusb-not-supported-title": {
-    "defaultMessage": "This browser does not support WebUSB",
+    "defaultMessage": "El navegador no es compatible con WebUSB",
     "description": "Title of dialog shown when user's browser doesn't support WebUSB"
   },
   "webusb-why-use": {
-    "defaultMessage": "With WebUSB you can program your Calliope mini and connect to the serial console directly from the online editor.",
+    "defaultMessage": "Con WebUSB puedes programar el Calliope mini y conectarte a la consola serie directamente desde el editor en línea.",
     "description": "Shown to encourage use of browser that supports WebUSB"
   },
   "welcome-message": {
-    "defaultMessage": "Watch our short guide to some of the key features, or get coding right away.",
+    "defaultMessage": "Mira nuestra guía breve sobre algunas de las características más importantes o empieza ya a programar.",
     "description": "Text in the welcome dialogn"
   },
   "welcome-title": {
-    "defaultMessage": "Welcome to the Calliope mini Python Editor",
+    "defaultMessage": "Bienvenido al editor Python de Calliope mini",
     "description": "Title for the welcome dialog"
   },
   "zoom-in-action": {
-    "defaultMessage": "Zoom in",
+    "defaultMessage": "Acercarse",
     "description": "Text label for zoom in button"
   },
   "zoom-out-action": {
-    "defaultMessage": "Zoom out",
+    "defaultMessage": "Alejar",
     "description": "Text label for zoom out button"
   }
 }
