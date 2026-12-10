@@ -40,9 +40,11 @@ const SendButton = React.forwardRef(
     const actions = useProjectActions();
     const { isMobile, isControllerApp } = useUrl();
     const device = useDevice();
-    // The connection widget has its own connect button and panel.
-    const ownConnectMenu =
-      !isControllerApp && !(device instanceof WidgetDeviceConnection);
+    // The connection widget has its own connect button and panel, and its
+    // transfer dialog says how the program gets onto the mini: the menu and
+    // the "Connect via WebUSB" hover text are the editor's own connection's.
+    const widgetConnection = device instanceof WidgetDeviceConnection;
+    const ownConnectMenu = !isControllerApp && !widgetConnection;
     const handleToggleConnected = useCallback(async () => {
       if (connected) {
         await actions.disconnect(menuButtonRef);
@@ -98,6 +100,7 @@ const SendButton = React.forwardRef(
             <Tooltip
               hasArrow
               placement="top-start"
+              isDisabled={widgetConnection}
               label={intl.formatMessage({
                 id: "send-hover",
               })}
