@@ -19,7 +19,8 @@ import { RiUsbLine } from "react-icons/ri";
 import { FormattedMessage, useIntl } from "react-intl";
 import { zIndexAboveTerminal } from "../common/zIndex";
 import { ConnectionAction, ConnectionStatus } from "../device/device";
-import { useConnectionStatus } from "../device/device-hooks";
+import { useConnectionStatus, useDevice } from "../device/device-hooks";
+import { WidgetDeviceConnection } from "../device/widget-device";
 import MoreMenuButton from "./MoreMenuButton";
 import { useProjectActions } from "./project-hooks";
 import { useUrl } from "../common/use-url";
@@ -38,6 +39,10 @@ const SendButton = React.forwardRef(
     const connected = status === ConnectionStatus.CONNECTED;
     const actions = useProjectActions();
     const { isMobile, isControllerApp } = useUrl();
+    const device = useDevice();
+    // The connection widget has its own connect button and panel.
+    const ownConnectMenu =
+      !isControllerApp && !(device instanceof WidgetDeviceConnection);
     const handleToggleConnected = useCallback(async () => {
       if (connected) {
         await actions.disconnect(menuButtonRef);
@@ -108,7 +113,7 @@ const SendButton = React.forwardRef(
                 <FormattedMessage id="send-action" />
               </Button>
             </Tooltip>
-            {!isControllerApp && (
+            {ownConnectMenu && (
               <>
                 <MoreMenuButton
                   ref={menuButtonRef}

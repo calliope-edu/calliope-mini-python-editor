@@ -14,6 +14,9 @@ import { MicrobitWebUSBConnection } from "./device/webusb";
 import { DeviceContextProvider } from "./device/device-hooks";
 import { IframeDeviceConnection } from "./device/iframe-device";
 import { MockDeviceConnection } from "./device/mock";
+import { getConnectionWidget } from "./device/connection-widget";
+import { WidgetDeviceConnection } from "./device/widget-device";
+import ConnectionWidgetLanguage from "./device/ConnectionWidgetLanguage";
 import { isControllerAppMode } from "./fs/host";
 import DocumentationProvider from "./documentation/documentation-hooks";
 import SearchProvider from "./documentation/search/search-hooks";
@@ -39,12 +42,19 @@ const isMockDeviceMode = () =>
   );
 
 const logging = deployment.logging;
+// index.tsx loads the connection widget before this module when the editor
+// runs on its own address (device/connection-widget.ts).
+const connectionWidget = getConnectionWidget();
 const device = isMockDeviceMode()
   ? new MockDeviceConnection()
   : isControllerAppMode()
   ? // Embedded in calliope-campus: serial + flash route via iframe
     // postMessages rather than WebUSB. The host (campus) owns the device.
     new IframeDeviceConnection()
+  : connectionWidget
+  ? // On its own address: the Calliope connection widget in this page owns
+    // the device (USB and Bluetooth, mini 1 to 3), as Campus does.
+    new WidgetDeviceConnection(connectionWidget)
   : new MicrobitWebUSBConnection({ logging });
 
 const host = createHost(logging);
@@ -75,6 +85,9 @@ const App = () => {
           <SettingsProvider>
             <SessionSettingsProvider>
               <TranslationProvider>
+                {device instanceof WidgetDeviceConnection && (
+                  <ConnectionWidgetLanguage device={device} />
+                )}
                 <FileSystemProvider value={fs}>
                   <DeviceContextProvider value={device}>
                     <LanguageServerClientProvider>

@@ -28,6 +28,7 @@ import {
   WebUSBErrorCode,
 } from "../device/device";
 import { BoardId } from "../device/board-id";
+import { WidgetDeviceConnection } from "../device/widget-device";
 import { FileSystem, MAIN_FILE, Statistics, VersionAction } from "../fs/fs";
 import {
   isControllerAppMode,
@@ -133,6 +134,13 @@ export class ProjectActions {
     this.logging.event({
       type: "connect",
     });
+
+    if (this.device instanceof WidgetDeviceConnection) {
+      // The connection widget connects in its own panel, without the
+      // editor's WebUSB help.
+      await this.device.connect();
+      return this.device.status === ConnectionStatus.CONNECTED;
+    }
 
     if (this.device.status === ConnectionStatus.NOT_SUPPORTED) {
       this.webusbNotSupportedError(finalFocusRef);
@@ -524,6 +532,30 @@ export class ProjectActions {
         this.actionFeedback.expectedError({
           title: this.intl.formatMessage({ id: "failed-to-build-hex" }),
           description: e.message,
+        });
+      }
+      return;
+    }
+
+    if (this.device instanceof WidgetDeviceConnection) {
+      // On its own address the Calliope connection widget owns the mini: it
+      // transfers over the link it holds (USB or Bluetooth), asks how when
+      // there is none, and shows progress and errors itself.
+      this.device.projectName = this.project.name ?? "main";
+      try {
+        await this.device.flash(this.fs, {
+          partial: false,
+          progress: () => {},
+        });
+      } catch (e: any) {
+        this.actionFeedback.expectedError({
+          title: this.intl.formatMessage({
+            id:
+              e instanceof HexGenerationError
+                ? "failed-to-build-hex"
+                : "flashing-code",
+          }),
+          description: e?.message ?? String(e),
         });
       }
       return;
