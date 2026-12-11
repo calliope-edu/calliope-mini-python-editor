@@ -1,10 +1,12 @@
 {
   "files": {
-    "main.css": "/editors/python/static/css/main.5a28150f.css",
-    "main.js": "/editors/python/static/js/main.518b2f1d.js",
+    "main.js": "/editors/python/static/js/main.7ef84631.js",
+    "static/css/937.5a28150f.chunk.css": "/editors/python/static/css/937.5a28150f.chunk.css",
+    "static/js/937.efa8e9b1.chunk.js": "/editors/python/static/js/937.efa8e9b1.chunk.js",
+    "static/js/27.95464870.chunk.js": "/editors/python/static/js/27.95464870.chunk.js",
     "static/js/288.67b53f82.chunk.js": "/editors/python/static/js/288.67b53f82.chunk.js",
     "static/js/263.f3ae533e.chunk.js": "/editors/python/static/js/263.f3ae533e.chunk.js",
-    "static/js/52.23109a92.chunk.js": "/editors/python/static/js/52.23109a92.chunk.js",
+    "static/js/52.9c5d857f.chunk.js": "/editors/python/static/js/52.9c5d857f.chunk.js",
     "static/js/727.21ccfaba.chunk.js": "/editors/python/static/js/727.21ccfaba.chunk.js",
     "static/js/524.9d804e8c.chunk.js": "/editors/python/static/js/524.9d804e8c.chunk.js",
     "static/js/867.5aef20ad.chunk.js": "/editors/python/static/js/867.5aef20ad.chunk.js",
@@ -22,12 +24,12 @@
     "static/js/124.3d78f774.chunk.js": "/editors/python/static/js/124.3d78f774.chunk.js",
     "static/js/416.645ee6ba.chunk.js": "/editors/python/static/js/416.645ee6ba.chunk.js",
     "static/js/164.ab958192.chunk.js": "/editors/python/static/js/164.ab958192.chunk.js",
-    "static/js/506.3baf2b10.chunk.js": "/editors/python/static/js/506.3baf2b10.chunk.js",
+    "static/js/462.99464339.chunk.js": "/editors/python/static/js/462.99464339.chunk.js",
     "static/js/947.cf1f599b.chunk.js": "/editors/python/static/js/947.cf1f599b.chunk.js",
     "static/js/959.1dd84032.chunk.js": "/editors/python/static/js/959.1dd84032.chunk.js",
     "static/js/531.5601d664.chunk.js": "/editors/python/static/js/531.5601d664.chunk.js",
     "static/js/235.00966329.chunk.js": "/editors/python/static/js/235.00966329.chunk.js",
-    "static/js/492.f32d8e3e.chunk.js": "/editors/python/static/js/492.f32d8e3e.chunk.js",
+    "static/js/492.97ed51c0.chunk.js": "/editors/python/static/js/492.97ed51c0.chunk.js",
     "static/js/366.2a4f745b.chunk.js": "/editors/python/static/js/366.2a4f745b.chunk.js",
     "static/js/132.2c5c12f4.chunk.js": "/editors/python/static/js/132.2c5c12f4.chunk.js",
     "static/js/385.27a767a7.chunk.js": "/editors/python/static/js/385.27a767a7.chunk.js",
@@ -38,8 +40,8 @@
     "static/js/163.94704fd6.chunk.js": "/editors/python/static/js/163.94704fd6.chunk.js",
     "static/js/564.fe38aba9.chunk.js": "/editors/python/static/js/564.fe38aba9.chunk.js",
     "static/js/420.6ebc314f.chunk.js": "/editors/python/static/js/420.6ebc314f.chunk.js",
-    "static/js/27.95464870.chunk.js": "/editors/python/static/js/27.95464870.chunk.js",
-    "static/js/596.ab70ac61.chunk.js": "/editors/python/static/js/596.ab70ac61.chunk.js",
+    "static/js/312.bdf27c6f.chunk.js": "/editors/python/static/js/312.bdf27c6f.chunk.js",
+    "static/js/50.64925cbd.chunk.js": "/editors/python/static/js/50.64925cbd.chunk.js",
     "static/media/transfer-hex-mac.gif": "/editors/python/static/media/transfer-hex-mac.c41e47321e21ca8d31a8.gif",
     "static/media/calliope-v3-radio.hex": "/editors/python/static/media/calliope-v3-radio.44c6aa653305ca1e2d1c.hex",
     "static/media/calliope-v3.hex": "/editors/python/static/media/calliope-v3.3f0751f2b43fcaffbe92.hex",
@@ -63,14 +65,13 @@
     "static/media/drag-image.svg": "/editors/python/static/media/drag-image.2bce3237f83c1637f3dab6b25eecbe65.svg",
     "static/media/radio.svg": "/editors/python/static/media/radio.da322b705e1cdae85b1c9bb3f8c98294.svg",
     "static/media/compass-heading.svg": "/editors/python/static/media/compass-heading.8d07c89686ac7a2354068ab930abc5b5.svg",
-    "index.html": "/editors/python/index.html",
     "static/media/compass.svg": "/editors/python/static/media/compass.5a854315a4b23fc9da32385c9ef35da3.svg",
+    "index.html": "/editors/python/index.html",
     "static/media/pins.svg": "/editors/python/static/media/pins.9ab8c03e1a4c44534900a9d386f221c6.svg",
     "static/media/button-press.svg": "/editors/python/static/media/button-press.796196c6d6e2251af13aee17cf9843fb.svg",
     "static/media/microphone.svg": "/editors/python/static/media/microphone.a0657be5d325d8c4985e992913e183af.svg"
   },
   "entrypoints": [
-    "static/css/main.5a28150f.css",
-    "static/js/main.518b2f1d.js"
+    "static/js/main.7ef84631.js"
   ]
 }
