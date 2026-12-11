@@ -47,10 +47,13 @@ const buildInfo = (env = process.env) => {
     version: env.BUILD_VERSION || git("rev-parse --abbrev-ref HEAD") || "local",
     commit: env.BUILD_COMMIT || git("rev-parse HEAD"),
     builtAt: env.BUILD_AT || new Date().toISOString().replace(/\.\d+Z$/, "Z"),
-    // The Python editor carries neither calliope-ui nor the connection widget
-    // yet; editors that do give { tag, commit } here (tag "" on dev).
+    // The Python editor carries no calliope-ui of its own. The connection
+    // widget comes as its prebuilt script beside the root build
+    // (docs/connection-widget.md); the workflow names the widget commit.
     ui: null,
-    widget: null,
+    widget: env.BUILD_WIDGET_COMMIT
+      ? { tag: env.BUILD_WIDGET_TAG || "", commit: env.BUILD_WIDGET_COMMIT }
+      : null,
     // Pinned library forks, name → commit (Blocks: "scratch-vm").
     libs: {},
   };

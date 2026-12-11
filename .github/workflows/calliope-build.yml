@@ -41,6 +41,11 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  # The connection widget commit (or tag) live builds carry; dev builds take
+  # its newest commit on master.
+  CONNECTION_WIDGET_LIVE: master
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -82,9 +87,28 @@ jobs:
             echo "BUILD_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           } >> "$GITHUB_ENV"
 
+      # The Calliope connection widget for the editor on its own address
+      # (docs/connection-widget.md): its prebuilt script, built from the widget
+      # repository, goes into the root build as connection-widget/. dev builds
+      # take the widget's newest commit; live builds take CONNECTION_WIDGET_LIVE
+      # (the widget has no releases yet; once it has, its newest release tag).
+      # The Campus build has none: Campus has the widget itself.
+      - name: Connection widget
+        id: widget
+        uses: calliope-edu/mini-connection-widget/.github/actions/bundle@master
+        with:
+          ref: ${{ github.ref_type == 'tag' && env.CONNECTION_WIDGET_LIVE || 'master' }}
+          path: ${{ runner.temp }}/connection-widget
+
       - name: Build for the site root
-        run: npx craco build && mkdir -p "$RUNNER_TEMP/out" && cp -r build/. "$RUNNER_TEMP/out/" && rm -rf build
+        run: |
+          npx craco build
+          mkdir -p "$RUNNER_TEMP/out"
+          cp -r build/. "$RUNNER_TEMP/out/"
+          cp -r "$RUNNER_TEMP/connection-widget" "$RUNNER_TEMP/out/connection-widget"
+          rm -rf build
         env:
+          BUILD_WIDGET_COMMIT: ${{ steps.widget.outputs.commit }}
           # CI=true would turn lint warnings into build errors.
           CI: 'false'
           GENERATE_SOURCEMAP: 'false'
@@ -113,9 +137,11 @@ jobs:
           if [ "$REF_TYPE" = tag ]; then target=build-live; fi
           short=${SOURCE_SHA:0:7}
           out="$RUNNER_TEMP/out"
-          # The same values both builds compiled in (step "Build info").
-          node bin/build-info.js > "$out/BUILD.json"
-          cp "$out/BUILD.json" "$out/editors/$name/BUILD.json"
+          # The same values both builds compiled in (step "Build info"); the
+          # root build also names the connection widget it carries, the Campus
+          # build has none (Campus has its own).
+          BUILD_WIDGET_COMMIT='${{ steps.widget.outputs.commit }}' node bin/build-info.js > "$out/BUILD.json"
+          node bin/build-info.js > "$out/editors/$name/BUILD.json"
           cat "$out/BUILD.json"
           mkdir publish && cd publish
           git init -q

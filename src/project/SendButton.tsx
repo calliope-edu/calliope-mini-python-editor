@@ -19,7 +19,8 @@ import { RiUsbLine } from "react-icons/ri";
 import { FormattedMessage, useIntl } from "react-intl";
 import { zIndexAboveTerminal } from "../common/zIndex";
 import { ConnectionAction, ConnectionStatus } from "../device/device";
-import { useConnectionStatus } from "../device/device-hooks";
+import { useConnectionStatus, useDevice } from "../device/device-hooks";
+import { WidgetDeviceConnection } from "../device/widget-device";
 import MoreMenuButton from "./MoreMenuButton";
 import { useProjectActions } from "./project-hooks";
 import { useUrl } from "../common/use-url";
@@ -38,6 +39,12 @@ const SendButton = React.forwardRef(
     const connected = status === ConnectionStatus.CONNECTED;
     const actions = useProjectActions();
     const { isMobile, isControllerApp } = useUrl();
+    const device = useDevice();
+    // The connection widget has its own connect button and panel, and its
+    // transfer dialog says how the program gets onto the mini: the menu and
+    // the "Connect via WebUSB" hover text are the editor's own connection's.
+    const widgetConnection = device instanceof WidgetDeviceConnection;
+    const ownConnectMenu = !isControllerApp && !widgetConnection;
     const handleToggleConnected = useCallback(async () => {
       if (connected) {
         await actions.disconnect(menuButtonRef);
@@ -93,6 +100,7 @@ const SendButton = React.forwardRef(
             <Tooltip
               hasArrow
               placement="top-start"
+              isDisabled={widgetConnection}
               label={intl.formatMessage({
                 id: "send-hover",
               })}
@@ -108,7 +116,7 @@ const SendButton = React.forwardRef(
                 <FormattedMessage id="send-action" />
               </Button>
             </Tooltip>
-            {!isControllerApp && (
+            {ownConnectMenu && (
               <>
                 <MoreMenuButton
                   ref={menuButtonRef}

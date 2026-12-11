@@ -12,6 +12,9 @@ new_translations
 # production
 /build
 
+# The connection widget's script for local runs (docs/connection-widget.md)
+/public/connection-widget
+
 # misc
 .DS_Store
 .env.local

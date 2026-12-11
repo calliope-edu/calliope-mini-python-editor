@@ -42,8 +42,10 @@ variant (`/editors/python/BUILD.json`), with the same values.
 | `widget`  | The connection widget's state, the same shape as `ui`; `null` in editors without it.                                    |
 | `libs`    | Pinned library forks, name → full commit, e.g. `{ "scratch-vm": "9115be5…" }` in Blocks; `{}` where there are none.     |
 
-The Python editor carries neither calliope-ui nor the widget yet (they come
-with the prebuilt widget bundle), so `ui` and `widget` are `null`.
+The Python editor carries no calliope-ui of its own, so `ui` is `null`.
+`widget` names the connection widget commit the root build carries
+([connection-widget.md](connection-widget.md)), `{ "tag": "", "commit": "…" }`;
+it is `null` in the Campus variant, which has no widget.
 
 The older shape (`name`, `ref`, `source`, `base`, `built`, Blocks also
 `scratchVm`) is still on the `build-live` commits Campus pins until the next
@@ -79,7 +81,7 @@ separator, black text:
 
 Editors with calliope-ui and the widget add a second line,
 `UI v0.3.0 · Widget v0.4.1` on live and `UI 6faa0c1 · Widget 9e8d7c6` on dev;
-the Python editor has none. The about dialog's "Editor" row shows the same
+the Python editor's root build has the widget part (`Widget 9e8d7c6`). The about dialog's "Editor" row shows the same
 version and links to the commit.
 
 ## In Campus
